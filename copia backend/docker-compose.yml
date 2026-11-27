@@ -1,0 +1,71 @@
+name: buonero
+
+services:
+  mongo:
+    image: mongo:8.0
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "try { rs.status().ok } catch(e) { rs.initiate({_id:'rs0',members:[{_id:0,host:'localhost:27017'}]}).ok }"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  db:
+    image: postgres:15-alpine
+    container_name: buonero-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: "${DB_NAME:-tuto_django}"
+      POSTGRES_USER: "${DB_USER:-admin}"
+      POSTGRES_PASSWORD: "${DB_PASSWORD:-admin}"
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      # El host ya tiene un PostgreSQL local en 5432, por eso se publica en 5433.
+      # Si detienes el local (./scripts/postgres.sh stop), puedes usar DB_HOST_PORT=5432.
+      - "${DB_HOST_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-admin} -d ${DB_NAME:-tuto_django}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build:
+      context: ./web_buonero
+      dockerfile: Dockerfile
+    container_name: buonero-api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+    environment:
+      DJANGO_SECRET_KEY: "${DJANGO_SECRET_KEY:-django-insecure-cambiar-en-produccion}"
+      DJANGO_DEBUG: "${DJANGO_DEBUG:-True}"
+      DJANGO_ALLOWED_HOSTS: "${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1,0.0.0.0,web}"
+      DB_NAME: "${DB_NAME:-tuto_django}"
+      DB_USER: "${DB_USER:-admin}"
+      DB_PASSWORD: "${DB_PASSWORD:-admin}"
+      DB_HOST: db
+      DB_PORT: "5432"
+      MONGO_URI: "mongodb://mongo:27017/?replicaSet=rs0&directConnection=true"
+      MONGO_DB: "${MONGO_DB:-buhonero}"
+      SEED_ADMIN_PASSWORD: "${SEED_ADMIN_PASSWORD:-Buonero2026!}"
+      SEED_USER_PASSWORD: "${SEED_USER_PASSWORD:-Buonero2026!}"
+      SEED_RESET_PASSWORDS: "${SEED_RESET_PASSWORDS:-False}"
+    ports:
+      - "${API_HOST_PORT:-8000}:8000"
+    command: >
+      sh -c "python manage.py migrate --noinput &&
+             python manage.py seed_usuarios &&
+             python manage.py runserver 0.0.0.0:8000"
+
+volumes:
+  postgres_data:
+  mongo_data:

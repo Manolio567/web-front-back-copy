@@ -1,0 +1,9 @@
+:root, :root[data-tema="violeta"] { --header-bg:#19151f; --nav-link:#f1eaf8; --chip-bg:#292131; --chip-text:#eee3f8; --card-bg:#24202b; --card-text:#f4f0f8; --price:#fff; --available:#6ee7a0; --muted:#c4b5ce; --footer-bg:#19151f; --border:#64566f; --white:#100d15; --accent:#7537ac; --danger:#ffb4ab; }
+:root[data-tema="bosque"] { --header-bg:#10231c; --nav-link:#e5f5e9; --chip-bg:#213e30; --chip-text:#e5f5e9; --card-bg:#1a3329; --card-text:#e9f5ef; --price:#fff; --available:#86efac; --muted:#b8cec2; --footer-bg:#10231c; --border:#526f61; --white:#0c1913; --accent:#216843; --danger:#ffb4ab; }
+:root[data-tema="oceano"] { --header-bg:#102335; --nav-link:#e4f1fc; --chip-bg:#203c55; --chip-text:#e4f1fc; --card-bg:#19334a; --card-text:#eef6ff; --price:#fff; --available:#86efac; --muted:#b7cddd; --footer-bg:#102335; --border:#526e85; --white:#0b1927; --accent:#235f9d; --danger:#ffb4ab; }
+:root[data-tema="claro"] { --header-bg:#f4f0fa; --nav-link:#21182c; --chip-bg:#e7dfef; --chip-text:#21182c; --card-bg:#fff; --card-text:#21182c; --price:#21182c; --available:#146c39; --muted:#60556d; --footer-bg:#eee8f4; --border:#95859f; --white:#faf8fc; --accent:#7130a8; --danger:#ac201a; }
+.navbar, .footer, .product-card, .carrito { color:var(--card-text); }
+.navbar-links a { color:var(--nav-link); }
+.navbar-brand strong { color:var(--nav-link); font-family:Georgia,serif; font-size:1.4rem; }
+.navbar-search input { background:var(--chip-bg); color:var(--chip-text); }
+.buho-primary { background:var(--accent); }

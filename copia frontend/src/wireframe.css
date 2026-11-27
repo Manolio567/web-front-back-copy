@@ -1,0 +1,796 @@
+/* Public storefront styling aligned with the Buho wireframes. */
+.app {
+  --wire-black: #050505;
+  --wire-panel: #1e1e1e;
+  --wire-card: #303030;
+  --wire-purple: #bd70e2;
+  --wire-line: #555;
+  --wire-green: #33c69c;
+  --accent: var(--wire-purple);
+  --header-bg: var(--wire-panel);
+  --footer-bg: var(--wire-panel);
+  --card-bg: var(--wire-panel);
+  --card-text: #f1eff2;
+  --nav-link: #f1eff2;
+  --chip-bg: var(--wire-panel);
+  --chip-text: #eee;
+  --border: var(--wire-line);
+  --white: #fff;
+  min-height: 100vh;
+  color: #f1eff2;
+  background: #f4f3f5 url('/bgclaro-buonero.jpg') center top / cover fixed;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.app button,
+.app input,
+.app select,
+.app textarea {
+  font: inherit;
+}
+.app button {
+  color: inherit;
+}
+.app .navbar {
+  position: relative;
+  top: auto;
+  padding: 0;
+  color: #f1eff2;
+  background: var(--wire-panel);
+  border-bottom: 1px solid #777;
+}
+.app .navbar-top {
+  display: grid;
+  grid-template-columns: minmax(220px, 300px) minmax(200px, 1fr) auto;
+  grid-template-rows: 46px 124px;
+  grid-template-areas:
+    "links links links"
+    "brand search actions";
+  gap: 0 24px;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0 3%;
+  border: 0;
+}
+.app .navbar-links {
+  grid-area: links;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0 -3%;
+  padding: 0 3%;
+  background: var(--wire-black);
+}
+.app .navbar-links a {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 8px;
+  color: #eee;
+  font-size: 14px;
+}
+.app .navbar-links a:hover,
+.app .navbar-links a:focus-visible {
+  color: var(--wire-purple);
+  border-bottom: 4px solid var(--wire-purple);
+}
+.app .navbar-brand {
+  grid-area: brand;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  height: 124px;
+  gap: 0;
+}
+.app .navbar-brand strong {
+  display: block;
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  color: transparent;
+  font-size: 0;
+  background: url('/logo-buonero.jpg') left center / contain no-repeat;
+}
+.app .navbar-brand span {
+  display: none;
+}
+.app .navbar-search {
+  grid-area: search;
+  align-self: center;
+  max-width: none;
+}
+.app .navbar-search::before {
+  content: '';
+  left: 15px;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #eee;
+  border-radius: 50%;
+}
+.app .navbar-search::after {
+  content: '';
+  position: absolute;
+  top: calc(50% + 8px);
+  left: 31px;
+  width: 9px;
+  height: 2px;
+  background: #eee;
+  transform: rotate(45deg);
+}
+.app .navbar-search input {
+  height: 50px;
+  padding: 10px 16px 10px 48px;
+  color: #f5f5f5;
+  background: #444;
+  border: 0;
+  border-radius: 0;
+  font-size: clamp(16px, 2vw, 22px);
+}
+.app .navbar-search input::placeholder {
+  color: #ccc;
+  opacity: 1;
+}
+.app .navbar-actions {
+  grid-area: actions;
+  align-self: center;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  max-width: 360px;
+}
+.app .navbar-actions > button:not(.action) {
+  padding: 9px 12px;
+  color: #eee;
+  background: #444;
+}
+.app .navbar-actions .action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 0;
+  color: #eee;
+  font-size: 14px;
+}
+.app .navbar-actions .action .icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  color: #fff;
+  background: #666;
+  border-radius: 50%;
+  font-size: 24px;
+}
+.app .chips {
+  display: flex;
+  justify-content: space-around;
+  gap: 0;
+  padding: 0 3%;
+  overflow-x: auto;
+  color: #eee;
+  background: var(--wire-panel);
+  border-top: 1px solid #444;
+}
+.app .chip {
+  flex: 1 0 auto;
+  padding: 10px 14px;
+  color: #eee;
+  background: transparent;
+  border: 0;
+  border-right: 1px solid #555;
+  border-radius: 0;
+  text-align: center;
+  font-size: clamp(13px, 1.4vw, 18px);
+}
+.app .chip:last-child {
+  border-right: 0;
+}
+.app .chip:hover {
+  color: var(--wire-purple);
+  background: #25212a;
+  transform: none;
+}
+.app .page-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  outline: none;
+}
+.app .buho-panel {
+  width: min(100% - 40px, 1500px);
+  margin: 28px auto;
+  padding: 28px;
+  color: #eee;
+  background: var(--wire-panel);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.app .buho-panel h1,
+.app .buho-page h1 {
+  color: inherit;
+}
+.app .catalog-page > h1 {
+  margin: -28px -28px 22px;
+  padding: 26px 4%;
+  color: #f4f2f5;
+  background: #191719 url('/bgoscuro-buonero.jpg') center 42% / cover no-repeat;
+  font-size: clamp(26px, 3vw, 36px);
+}
+.app .catalog-page > p[role='status'] {
+  color: #eee;
+}
+.app .buho-products {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin: 24px 0;
+}
+.app .buho-product {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 12px;
+  color: #eee;
+  background: var(--wire-card);
+  border: 0;
+  border-radius: 0;
+}
+.app .buho-product::before {
+  content: '★';
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  left: 12px;
+  color: #eee;
+  font-size: 28px;
+  pointer-events: none;
+}
+.app .buho-product img {
+  width: 100%;
+  height: 190px;
+  margin-bottom: 12px;
+  object-fit: contain;
+  background: var(--wire-card);
+}
+.app .buho-product h2 {
+  min-height: 54px;
+  margin: 0 0 10px;
+  color: #eee;
+  font-size: 17px;
+  text-align: left;
+}
+.app .buho-product h2 button {
+  color: inherit;
+  text-align: left;
+}
+.app .buho-product p {
+  margin: 5px 0;
+  color: #ddd;
+}
+.app .buho-product .buho-primary {
+  margin-top: auto;
+}
+.app .buho-primary {
+  padding: 9px 16px;
+  color: #fff;
+  background: transparent;
+  border: 2px solid var(--wire-purple);
+  border-radius: 0;
+  font-weight: 500;
+}
+.app .buho-primary:hover {
+  background: #39303f;
+}
+.app .catalog-page nav[aria-label='Paginación'] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 24px 0 0;
+}
+.app .catalog-page nav[aria-label='Paginación'] button,
+.app .catalog-page > button {
+  padding: 8px 14px;
+  color: #eee;
+  background: #303030;
+  border: 0;
+  border-radius: 0;
+}
+.app .product-detail-page {
+  color: #eee;
+  background: transparent;
+}
+.app .product-detail-page > h1 {
+  margin: 18px 0;
+  color: #191719;
+  font-family: Georgia, serif;
+  text-transform: uppercase;
+}
+.app .product-detail-page > .buho-content {
+  grid-template-columns: minmax(0, 1.8fr) minmax(300px, .85fr);
+  align-items: stretch;
+  gap: 28px;
+  width: 100%;
+  margin: 18px 0;
+  padding: 0;
+  color: #eee;
+  background: transparent;
+}
+.app .product-detail-page > .buho-content > div:first-child {
+  min-width: 0;
+}
+.app .product-detail-page > .buho-content img {
+  width: 100%;
+  height: clamp(360px, 42vw, 560px);
+  max-height: none;
+  object-fit: contain;
+  background: var(--wire-panel);
+}
+.app .product-detail-page .buho-thumbs {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+.app .product-detail-page .buho-thumbs button {
+  min-width: 76px;
+  min-height: 66px;
+  color: #ddd;
+  background: var(--wire-panel);
+  border: 1px solid #444;
+}
+.app .product-detail-page .buho-thumbs button[aria-pressed='true'] {
+  border: 2px solid var(--wire-purple);
+}
+.app .product-detail-page > .buho-content > div:last-child {
+  padding: 22px 24px;
+  color: #eee;
+  background: var(--wire-panel);
+}
+.app .product-detail-page > .buho-content > div:last-child p {
+  margin: 12px 0;
+}
+.app .product-detail-page form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 14px;
+  margin-top: 18px;
+}
+.app .product-detail-page form label {
+  display: grid;
+  gap: 6px;
+}
+.app .product-detail-page form input {
+  width: 100px;
+  padding: 9px;
+  color: #eee;
+  background: #333;
+  border: 1px solid #666;
+}
+.app .cart-page {
+  width: min(430px, 100% - 24px);
+  min-height: 70vh;
+  margin: 0 0 0 auto;
+  padding: 28px;
+  color: #eee;
+  background: var(--wire-black);
+}
+.app .cart-page > h1 {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #555;
+  font-size: 22px;
+}
+.app .cart-page > button:first-of-type {
+  margin: 12px 0;
+  color: #ccc;
+}
+.app .buho-cart-line {
+  grid-template-columns: 1fr;
+  gap: 14px;
+  padding: 22px 0;
+  border-color: #555;
+  border-radius: 0;
+}
+.app .buho-cart-line input {
+  max-width: 130px;
+}
+.app .buho-page {
+  color: #222;
+  background: url('/bgclaro-buonero.jpg') center top / cover;
+}
+.app .buho-banner {
+  min-height: 150px;
+  padding: 32px max(24px, calc((100% - 1360px) / 2));
+  color: #f4f2f5;
+  background-color: #17131e;
+  background-position: center 42%;
+  background-size: cover;
+}
+.app .buho-banner > p {
+  color: #eee;
+  letter-spacing: 0;
+}
+.app .page-inicio .buho-banner,
+.app .page-contacto .buho-banner,
+.app .page-nosotros .buho-banner {
+  background-image: linear-gradient(#0004, #0004), url('/bgoscuro-buonero.jpg');
+}
+.app .page-inicio .buho-banner {
+  min-height: 240px;
+}
+.app .page-inicio .buho-content,
+.app .page-nosotros .buho-content {
+  width: min(100% - 48px, 1360px);
+  margin: 32px auto;
+  padding: 28px;
+  color: #242128;
+  background: transparent;
+  border: 0;
+}
+.app .page-inicio .buho-content img {
+  max-height: 500px;
+  object-fit: contain;
+}
+.app .page-nosotros .buho-content {
+  grid-template-columns: minmax(300px, .9fr) 1.3fr;
+  align-items: center;
+}
+.app .page-nosotros .buho-content:not(:has(img))::before {
+  content: '';
+  display: block;
+  min-height: 320px;
+  background: url('/sobre-nosotros.jpg') center / cover no-repeat;
+}
+.app .page-nosotros .buho-content p {
+  color: #242128;
+}
+.app .page-contacto .buho-content {
+  width: min(100% - 48px, 1360px);
+  margin: 24px auto 40px;
+  padding: 28px;
+  color: #eee;
+  background: var(--wire-panel);
+}
+.app .page-contacto .buho-content p {
+  margin: 12px 0;
+}
+.app .footer {
+  margin-top: auto;
+  padding: 32px 3% 18px;
+  color: #ccc;
+  background: var(--wire-panel);
+  border-top: 0;
+}
+.app .footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 28px;
+  max-width: 1500px;
+}
+.app .footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: #eee;
+}
+.app .footer-brand strong {
+  display: block;
+  width: min(100%, 280px);
+  height: 90px;
+  overflow: hidden;
+  color: transparent;
+  font-size: 0;
+  background: url('/logo-buonero.jpg') left center / contain no-repeat;
+}
+.app .footer-brand p {
+  max-width: 320px;
+  color: #ccc;
+  font-size: 14px;
+}
+.app .footer-col {
+  min-width: 0;
+  padding-left: 24px;
+  border-left: 1px solid #555;
+}
+.app .footer-col h2 {
+  margin-bottom: 10px;
+  color: #eee;
+  font-size: 18px;
+}
+.app .footer-col li,
+.app .footer-col button,
+.app .footer-col a,
+.app .footer-col p {
+  color: #ccc;
+  font-size: 15px;
+  text-align: left;
+}
+.app .footer-col button:hover,
+.app .footer-col a:hover {
+  color: var(--wire-purple);
+}
+.app .footer-bottom {
+  max-width: none;
+  margin: 24px 0 0;
+  padding-top: 16px;
+  color: #bbb;
+  border-color: #444;
+  font-size: 14px;
+}
+.app :focus-visible {
+  outline-color: var(--wire-purple);
+}
+@media (max-width: 1000px) {
+  .app .navbar-top {
+    grid-template-columns: minmax(180px, 240px) minmax(180px, 1fr);
+    grid-template-rows: 46px 104px auto;
+    grid-template-areas:
+      "links links"
+      "brand actions"
+      "search search";
+    gap: 0 16px;
+    padding-bottom: 12px;
+  }
+  .app .navbar-brand {
+    height: 100px;
+  }
+  .app .navbar-actions {
+    max-width: none;
+  }
+  .app .navbar-search {
+    width: 100%;
+  }
+  .app .buho-products {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 680px) {
+  .app .navbar-top {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:
+      "links"
+      "brand"
+      "search"
+      "actions";
+    gap: 12px;
+    padding: 0 16px 14px;
+  }
+  .app .navbar-links {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    min-height: 46px;
+    height: auto;
+    margin: 0 -16px;
+    padding: 0 12px;
+  }
+  .app .navbar-links a {
+    min-height: 42px;
+    font-size: 12px;
+  }
+  .app .navbar-brand {
+    height: 76px;
+  }
+  .app .navbar-brand strong {
+    height: 76px;
+    background-position: left center;
+  }
+  .app .navbar-actions {
+    justify-content: space-between;
+  }
+  .app .chips {
+    justify-content: flex-start;
+    padding: 0 8px;
+  }
+  .app .chip {
+    flex: 0 0 auto;
+    min-width: 120px;
+    font-size: 14px;
+  }
+  .app .buho-panel {
+    width: calc(100% - 20px);
+    margin: 12px auto;
+    padding: 18px;
+  }
+  .app .catalog-page > h1 {
+    margin: -18px -18px 18px;
+    padding: 22px 18px;
+  }
+  .app .buho-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .app .buho-product {
+    padding: 9px;
+  }
+  .app .buho-product img {
+    height: 120px;
+  }
+  .app .product-detail-page > .buho-content,
+  .app .page-nosotros .buho-content {
+    grid-template-columns: 1fr;
+  }
+  .app .product-detail-page > .buho-content img {
+    height: 300px;
+  }
+  .app .product-detail-page > .buho-content > div:last-child {
+    padding: 18px;
+  }
+  .app .page-inicio .buho-content,
+  .app .page-nosotros .buho-content,
+  .app .page-contacto .buho-content {
+    width: calc(100% - 20px);
+    padding: 18px;
+  }
+  .app .page-nosotros .buho-content:not(:has(img))::before {
+    min-height: 210px;
+  }
+  .app .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 12px;
+  }
+  .app .footer-brand {
+    grid-column: 1 / -1;
+  }
+  .app .footer-col {
+    padding-left: 12px;
+  }
+}
+
+/* Wireframe refinements */
+.app .navbar-links a.active {
+  color: #e3a1f4;
+  background: #221829;
+  border-bottom: 4px solid var(--wire-purple);
+  font-weight: 700;
+}
+.app .navbar-actions .action:hover .icon,
+.app .navbar-actions .action:focus-visible .icon {
+  background: var(--wire-purple);
+}
+.app .page-nosotros .buho-content img {
+  width: min(100%, 440px);
+  height: 285px;
+  max-height: 285px;
+  justify-self: center;
+  object-fit: cover;
+}
+.app .page-nosotros .buho-content:not(:has(img))::before {
+  width: min(100%, 440px);
+  min-height: 285px;
+  justify-self: center;
+}
+.app .cart-page {
+  position: fixed;
+  z-index: 150;
+  top: 0;
+  right: 0;
+  width: min(390px, 100vw);
+  height: 100dvh;
+  max-height: 100dvh;
+  min-height: 0;
+  margin: 0;
+  overflow-y: auto;
+  box-shadow: 0 0 0 100vmax rgb(0 0 0 / 48%);
+}
+.app .cart-page::before {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: rgb(0 0 0 / 48%);
+}
+@media (max-width: 680px) {
+  .app .page-nosotros .buho-content img {
+    width: 100%;
+    height: 220px;
+    max-height: 220px;
+  }
+  .app .page-nosotros .buho-content:not(:has(img))::before {
+    width: 100%;
+    min-height: 220px;
+  }
+  .app .cart-page {
+    width: min(390px, 100vw);
+  }
+}
+/* Admin uses the same charcoal and violet palette as the storefront. */
+.admin-shell {
+  --admin-primary: #bd70e2;
+  --admin-line: #4d4652;
+  color: #f1eff2;
+  background: #1e1e1e url('/bgclaro-buonero.jpg') center / cover fixed;
+}
+.admin-sidebar {
+  background: #080808;
+  border-right: 1px solid #4d4652;
+}
+.admin-brand-mark {
+  color: #f1eff2;
+  background: #2b2231;
+  border: 1px solid #7f4b99;
+}
+.admin-main {
+  background: transparent;
+}
+.admin-topbar {
+  color: #f1eff2;
+  background: #1e1e1e;
+  border-bottom: 2px solid #bd70e2;
+}
+.admin-content {
+  color: #201c24;
+}
+.admin-heading-row {
+  background: #1e1e1e;
+  border-bottom-color: #bd70e2;
+}
+.admin-stat-card,
+.admin-panel,
+.product-form {
+  background: #1e1e1e;
+  border-color: #4d4652;
+  color: #f1eff2;
+}
+.admin-table-wrap {
+  overflow-x: auto;
+}
+.admin-table th,
+.admin-table td {
+  background: #1e1e1e;
+  color: #f1eff2;
+  border-color: #4d4652;
+}
+.admin-table th {
+  background: #111;
+  color: #d99cec;
+}
+.product-form input:not([type="checkbox"]):not([type="file"]),
+.product-form textarea,
+.admin-table-toolbar input,
+.admin-table-toolbar button,
+.product-form select {
+  color: #f1eff2;
+  background: #302d32;
+  border: 1px solid #5a505e;
+}
+.product-form label,
+.form-field,
+.form-section-title h2,
+.form-section-title p,
+.image-alt-heading {
+  color: #e8e0eb;
+}
+.image-dropzone,
+.admin-placeholder-grid > div {
+  color: #e8e0eb;
+  background: #29252c;
+  border-color: #5a505e;
+}
+.admin-footer,
+.admin-footer span {
+  color: #c7bacb;
+}
+
+.admin-primary-btn,
+.submit-product,
+.access-denied button {
+  color: #fff;
+  background: #bd70e2;
+}
+.admin-primary-btn:hover,
+.submit-product:hover,
+.access-denied button:hover {
+  background: #a855c8;
+}
+.admin-nav button.active .admin-nav-icon {
+  background: #8b50a4;
+}
