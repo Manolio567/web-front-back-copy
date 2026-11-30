@@ -153,15 +153,3 @@ El proyecto está diseñado bajo una **Arquitectura de Microservicios** desacopl
   * [MongoDB Atomicity](https://www.mongodb.com/docs/manual/core/write-operations-atomicity/)
   * [MongoDB Transactions](https://www.mongodb.com/docs/manual/core/transactions/)
 
-## Incremento de Jazmín — 25-11-2026
-
-Contenidos, cuatro temas, carrito y checkout/resumen consumen la API Django local.
-Arrancar el backend hermano en `127.0.0.1:8000`; ejecutar `npm install` y
-`npm run dev`. El proxy de Vite reenvía `/api` al backend eliminando ese prefijo.
-La compra no usa pasarela de pago, por decisión de Jazmín.
-
-Consultar [tareas, pruebas y límites](docs/avance-jazmin.md). El frontend usa
-fragmentos de URL para sus vistas y conserva el producto/orden seleccionados
-en la sesión del navegador; la API verifica permisos y propiedad en cada consulta.
-Para desplegar, configurar también el proxy `/api` en el servidor de producción:
-la opción `server.proxy` de Vite solo se aplica al desarrollo.
