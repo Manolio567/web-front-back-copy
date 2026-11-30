@@ -1,0 +1,2640 @@
+[
+  {
+    "sku": "BUH-001",
+    "nombre": "Taurus TH9 9mm / 4,3\" / 17 Tiros",
+    "marca": "Taurus",
+    "descripcion": "Pistola de tamaño estándar diseñada para uso policial, militar y defensa. Destaca por su fiabilidad, alta capacidad de fuego, precisión y mecanismo de disparo de acción simple y doble (SA/DA) con martillo externo.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA y DA",
+      "Largo total: 196 mm",
+      "Largo cañón: 4,3\"",
+      "Capacidad: 17 tiros",
+      "Peso: 800 g",
+      "Color: Pavonado",
+      "Incluye: 3 cargadores",
+      "Procedencia: Brasil"
+    ],
+    "precio": 750000,
+    "moneda": "CLP",
+    "stock_fisico": 15,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/01-Taurus-TH9-9mm-1.png",
+      "/img/productos/02-Taurus-TH9-9mm.png",
+      "/img/productos/03-Taurus-TH9-9mm.png",
+      "/img/productos/Taurus.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-002",
+    "nombre": "CZ P-10 M 9mm / 3,3\" / 7 Tiros",
+    "marca": "CZ",
+    "descripcion": "Pistola subcompacta de percutor lanzado optimizada para porte oculto y defensa personal. Mantiene una ergonomía superior, retén interior de corredera y un disparador suave en dimensiones reducidas.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA",
+      "Largo total: 160 mm",
+      "Largo cañón: 3,3\"",
+      "Capacidad: 7 tiros",
+      "Peso: 570 g",
+      "Color: Pavonado",
+      "Procedencia: República Checa"
+    ],
+    "precio": 799000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CZ-P-10-M-1.jpg",
+      "/img/productos/CZ-P-10-M-2.jpg",
+      "/img/productos/cz-p10m-scaled-e1700835329213.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-003",
+    "nombre": "Beretta 92 FS Inox 9mm / 4,9\" / 15 Tiros",
+    "marca": "Beretta",
+    "descripcion": "Variante en acabado acero inoxidable satinado de alta resistencia contra la corrosión. Cuenta con empuñadura de servicio estándar, corredera abierta que previene encasquillamientos y sistema DA/SA con seguro y decocker ambidiestro.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA y DA",
+      "Largo total: 222 mm",
+      "Largo cañón: 4,9\"",
+      "Capacidad: 15 tiros",
+      "Peso: 1.350 g",
+      "Color: Inox",
+      "Incluye: 2 cargadores",
+      "Procedencia: Italia"
+    ],
+    "precio": 1550000,
+    "moneda": "CLP",
+    "stock_fisico": 5,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/beretta%2092%20FS.png",
+      "/img/productos/beretaFSinox2.jpg",
+      "/img/productos/beretaFSinox3.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-004",
+    "nombre": "Bul Cherokee Full Size 9mm / 4,45\" / 17 Tiros",
+    "marca": "Bul Armory",
+    "descripcion": "Pistola de servicio robusta y precisa con cuerpo de línea delgada y texturizado agresivo en la empuñadura para mejor agarre y control del retroceso. Su corredera larga ofrece mayor radio de visión.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA y DA",
+      "Largo cañón: 4,45\"",
+      "Capacidad: 17 tiros",
+      "Peso: 797 g",
+      "Incluye: 2 cargadores",
+      "Procedencia: Israel"
+    ],
+    "precio": 800000,
+    "moneda": "CLP",
+    "stock_fisico": 8,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Bul-Cherokee-F-9mm.jpg",
+      "/img/productos/Bulcherokeefs2.png",
+      "/img/productos/Bulcherokeefs3.png",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-005",
+    "nombre": "Sig Sauer P365 XL 9mm / 3,7\" / 12 Tiros",
+    "marca": "Sig Sauer",
+    "descripcion": "Pistola microcompacta de defensa que combina tamaño contenido con empuñadura extendida, cola de castor, gatillo plano Serie FLAT-X y corte en corredera listo para montaje de mira óptica de punto rojo.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA",
+      "Largo total: 167 mm",
+      "Largo cañón: 3,7\"",
+      "Capacidad: 12 tiros",
+      "Peso: 596 g",
+      "Color: Pavonado",
+      "Procedencia: EE.UU."
+    ],
+    "precio": 1250000,
+    "moneda": "CLP",
+    "stock_fisico": 7,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Sig%20Sauer.jpg",
+      "/img/productos/SSP365XL2.jpg",
+      "/img/productos/SSP365XL3-1.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-006",
+    "nombre": "Beretta M9A4 9mm / 5\" / 18 Tiros",
+    "marca": "Beretta",
+    "descripcion": "Versión modernizada de la legendaria M9 militar con mejoras ergonómicas: empuñadura tipo G de agarre sin holgura, riel Picatinny para accesorios, mirillas frontales de fibra óptica y mira trasera ajustable CHECKERED.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA y DA",
+      "Largo total: 217 mm",
+      "Largo cañón: 5\"",
+      "Capacidad: 18 tiros",
+      "Peso: 970 g",
+      "Color: Pavonado",
+      "Incluye: 3 cargadores",
+      "Procedencia: Italia"
+    ],
+    "precio": 1890000,
+    "moneda": "CLP",
+    "stock_fisico": 4,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/beretta%20m9a4.jpg",
+      "/img/productos/beretta%20m9a4%20%281%29.jpg",
+      "/img/productos/beretta%20m9a4%20%282%29.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-007",
+    "nombre": "Colt Competition 9mm / 5\" / 17 Tiros",
+    "marca": "Colt",
+    "descripcion": "Pistola 1911 de competición basada en la plataforma Commander con cañón de compensación de acero inoxidable, gatillo ajustable y empuñadura de goma texturizada. Ideal para tiro deportivo de precisión.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA",
+      "Largo total: 216 mm",
+      "Largo cañón: 5\"",
+      "Capacidad: 17 tiros",
+      "Peso: 1.100 g",
+      "Color: Acero inoxidable",
+      "Procedencia: EE.UU."
+    ],
+    "precio": 1680000,
+    "moneda": "CLP",
+    "stock_fisico": 3,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/colt-comp1-e1701880360125.jpg",
+      "/img/productos/coltcomp2.jpg",
+      "/img/productos/coltcomp3.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-008",
+    "nombre": "CZ 75 TS Czechmate 9mm / 5,4\" / 20 Tiros",
+    "marca": "CZ",
+    "descripcion": "Pistola de competición de alto nivel basada en la plataforma CZ 75, diseñada para IPSC Open Division. Incluye compensador integrado, riel Picatinny y empuñadura ergonómica de fibra de carbono.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA",
+      "Largo total: 251 mm",
+      "Largo cañón: 5,4\"",
+      "Capacidad: 20 tiros",
+      "Peso: 1.360 g",
+      "Color: Pavonado",
+      "Incluye: 4 cargadores",
+      "Procedencia: República Checa"
+    ],
+    "precio": 2950000,
+    "moneda": "CLP",
+    "stock_fisico": 2,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CZ-75-CZECHMATE-scaled-e1743166191793.jpg",
+      "/img/productos/CZ-75-TS-Czechmate___.jpg",
+      "/img/productos/CZ-75-TS-Czechmate___2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-009",
+    "nombre": "Bul SAS 2 Bullesteros 9mm / 5\" / 17 Tiros",
+    "marca": "Bul Armory",
+    "descripcion": "Pistola de competición IPSC Open basada en la plataforma 1911/2011 con compensador integrado, acabado plateado premium y empuñadura de doble columna de alto agarre. Fabricada en Israel con estándares de precisión de élite.",
+    "especificaciones": [
+      "Calibre: 9 mm",
+      "Sistema: Semiautomático",
+      "Acción: SA",
+      "Largo cañón: 5\"",
+      "Capacidad: 17 tiros",
+      "Color: Plateado / Silver",
+      "Incluye: 3 cargadores",
+      "Procedencia: Israel"
+    ],
+    "precio": 3200000,
+    "moneda": "CLP",
+    "stock_fisico": 2,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/BUL-SAS-2-BULLESTEROS.jpg",
+      "/img/productos/BULLESTEROS-SILVER-02-1.jpg",
+      "/img/productos/BULLESTEROS-SILVER-03-1.jpg",
+      "/img/productos/BULLESTEROS-SILVER-04-1.jpg",
+      "/img/productos/BULLESTEROS-SILVER-05-1.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-010",
+    "nombre": "Smith & Wesson 686 Plus .357 Mag / 4\" / 7 Tiros",
+    "marca": "Smith & Wesson",
+    "descripcion": "Revólver de doble acción en acero inoxidable con cilindro de 7 recámaras para .357 Magnum. Referente en fiabilidad para uso policial y defensa, con miras ajustables y empuñadura ergonómica.",
+    "especificaciones": [
+      "Calibre: .357 Magnum / .38 Special",
+      "Sistema: Revólver",
+      "Acción: SA y DA",
+      "Largo cañón: 4\"",
+      "Capacidad: 7 tiros",
+      "Color: Acero inoxidable",
+      "Procedencia: EE.UU."
+    ],
+    "precio": 1350000,
+    "moneda": "CLP",
+    "stock_fisico": 6,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Smith%20&%20wesson%20revolver.jpg",
+      "/img/productos/Smith%20&%20wesson%20revolver%202.jpg",
+      "/img/productos/Smith%20&%20wesson%20revolver%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-011",
+    "nombre": "Huglu Atrox Tactical Plus Gris .12 / 18\" / 7 Tiros",
+    "marca": "Huglu",
+    "descripcion": "Escopeta táctica liviana con riel Picatinny para acoplar accesorios y capacidad de 7+1 cartuchos calibre .12. Incorpora disipador de calor en el cañón, punto de mira protegido, alza ajustable y sistema de expulsión confiable incluso al accionar lentamente el bombeo.",
+    "especificaciones": [
+      "Tipo: Escopeta",
+      "Calibre: .12",
+      "Acción: Repetición (bombeo)",
+      "Disposición: Un cañón",
+      "Largo total: 970 mm",
+      "Largo cañón: 18\"",
+      "Capacidad: 7 tiros",
+      "Peso: 3.000 g",
+      "Color: Gris",
+      "Procedencia: Turquía"
+    ],
+    "precio": 550000,
+    "moneda": "CLP",
+    "stock_fisico": 12,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Huglu-Atrox-Tactical-Plus-Gris-.12-18-pul-_7-Tiros-e1700498427104.jpg",
+      "/img/productos/01-Huglu-Atrox-Tactical-Plus-Gris-.12-18-pul-7-Tiros.jpg",
+      "/img/productos/02-Huglu-Atrox-Tactical-Plus-Gris-.12-18-pul-7-Tiros.jpg",
+      "/img/productos/Huglu-Atrox-Tactical-Plus-Gris-.12-18-pul-_7-%203.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-012",
+    "nombre": "Hatsan Optima S12 .12 / 30\" / 2 Tiros",
+    "marca": "Hatsan",
+    "descripcion": "Escopeta de doble cañón superpuesto en calibre .12 con culata y guardamanos fabricados en nogal pulido al aceite. Diseñada para ofrecer simplicidad mecánica y un desempeño confiable en cualquier condición climática.",
+    "especificaciones": [
+      "Tipo: Escopeta",
+      "Calibre: .12",
+      "Disposición: Doble cañón",
+      "Largo cañón: 30\"",
+      "Capacidad: 2 tiros",
+      "Peso: 3.500 g",
+      "Material culata: Nogal",
+      "Procedencia: Turquía"
+    ],
+    "precio": 800000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/OPTIMA-S12-2-e1701187756618.jpg",
+      "/img/productos/OPTIMA-S12-1.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-013",
+    "nombre": "Benelli Supernova High Rib Comfort .12 / 28\" / 4 Tiros",
+    "marca": "Benelli",
+    "descripcion": "Escopeta de repetición robusta y práctica configurada para garantizar la comodidad y rapidez del tirador. Su armazón y culata fabricados en tecnopolímero ofrecen máxima resistencia tanto a bajas como a altas temperaturas.",
+    "especificaciones": [
+      "Tipo: Escopeta",
+      "Calibre: .12",
+      "Acción: Repetición",
+      "Disposición: Un cañón",
+      "Largo cañón: 28\"",
+      "Capacidad: 4 tiros",
+      "Peso: 3.600 g",
+      "Color: Pavonado",
+      "Procedencia: Italia"
+    ],
+    "precio": 1200000,
+    "moneda": "CLP",
+    "stock_fisico": 8,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Benelli-Super-Nova-highh-28-e1700576132735.jpg",
+      "/img/productos/Benelli-Super-Nova-28-1.jpg",
+      "/img/productos/Benelli-Super-Nova-28-2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-014",
+    "nombre": "Benelli M4 Tactical .12 / 18,5\" / 5 Tiros",
+    "marca": "Benelli",
+    "descripcion": "Escopeta semiautomática táctica de estándar militar con acabado Cerakote de alta resistencia a la intemperie y la corrosión, diseñada para máxima durabilidad y rendimiento operativo.",
+    "especificaciones": [
+      "Tipo: Escopeta",
+      "Calibre: .12",
+      "Acción: Semiautomático",
+      "Disposición: Un cañón",
+      "Largo total: 1.010 mm",
+      "Largo cañón: 18,5\"",
+      "Capacidad: 5 tiros",
+      "Peso: 3.800 g",
+      "Color: Cerakote",
+      "Procedencia: Italia"
+    ],
+    "precio": 3480000,
+    "moneda": "CLP",
+    "stock_fisico": 6,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/benelli-m4-cerakotee1-1-e1700576241150.jpg",
+      "/img/productos/Escopeta-Benelli-M4-Cerakote.jpg",
+      "/img/productos/Escopeta-Benelli-M4-Cerakote-3-nuevo.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-015",
+    "nombre": "Huglu Veyron Standard .12 / 20\" / 7 Tiros",
+    "marca": "Huglu",
+    "descripcion": "Escopeta semiautomática equipada con cañón fabricado en acero italiano y carcasa ligera de alta durabilidad, diseñada para lograr una agrupación eficiente y un manejo equilibrado.",
+    "especificaciones": [
+      "Tipo: Escopeta",
+      "Calibre: .12",
+      "Acción: Semiautomático",
+      "Largo cañón: 20\"",
+      "Capacidad: 7 tiros",
+      "Color: Pavonado",
+      "Culata: Sintético",
+      "Procedencia: Turquía"
+    ],
+    "precio": 980000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Escopeta-Huglu-Veyron-Standard-20-pulgaadas.jpg",
+      "/img/productos/Escopeta-Huglu-Veyron-Standard-20-pulgadas-1.jpg",
+      "/img/productos/Escopeta-Huglu-Veyron-Standard-2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-021",
+    "nombre": "Mauser M18 II Sintético .308 Win / 20\" / 5 Tiros",
+    "marca": "Mauser",
+    "descripcion": "Fusil de cerrojo robusto y preciso con cañón amartillado en frío de 20 pulgadas para agrupaciones sub-MOA. Combina culata sintética ergonómica de alta resistencia, cerrojo suave de acción corta de 60°, gatillo directo regulable y seguro de tres posiciones.",
+    "especificaciones": [
+      "Tipo: Fusil",
+      "Calibre: .308 Win",
+      "Acción: Repetición (cerrojo)",
+      "Largo total: 1.060 mm",
+      "Largo cañón: 20\"",
+      "Capacidad: 5 tiros",
+      "Peso: 2.900 g",
+      "Color: Pavonado",
+      "Procedencia: Alemania"
+    ],
+    "precio": 1699000,
+    "moneda": "CLP",
+    "stock_fisico": 7,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/MAUSER%20M18%20SINTETICO.jpg",
+      "/img/productos/Mauser-M18-Synthetic.jpg",
+      "/img/productos/Mauser-M18-Synthetic-1.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-022",
+    "nombre": "Savage AXIS XP .308 Win / 22\" / 4 Tiros",
+    "marca": "Savage",
+    "descripcion": "Rifle deportivo de fuego central concebido para ofrecer confiabilidad y precisión constante en caza y tiro deportivo. Equipado con cañón de 22 pulgadas y cargador desmontable de 4 tiros.",
+    "especificaciones": [
+      "Tipo: Fusil",
+      "Calibre: .308 Win",
+      "Acción: Repetición",
+      "Largo total: 1.114 mm",
+      "Largo cañón: 22\"",
+      "Capacidad: 4 tiros",
+      "Peso: 2.950 g",
+      "Color: Pavonado",
+      "Procedencia: Estados Unidos"
+    ],
+    "precio": 1100000,
+    "moneda": "CLP",
+    "stock_fisico": 9,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Savage-AXIS-XP-cal.-308-3-e1709741513273.jpg",
+      "/img/productos/Savage-AXIS-XP-cal.-308-1.jpg",
+      "/img/productos/Savage-AXIS-XP-cal.-308-2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-023",
+    "nombre": "Mossberg MVP Light .308 Win / 18,5\" / 10 Tiros",
+    "marca": "Mossberg",
+    "descripcion": "Fusil de cerrojo táctico y deportivo de la serie MVP diseñado para máxima precisión y versatilidad. Incorpora cañón de 18,5 pulgadas con paso de estrías 1:10, acabado en color arena y capacidad para 10 tiros.",
+    "especificaciones": [
+      "Tipo: Fusil",
+      "Calibre: .308 Win",
+      "Acción: Repetición (cerrojo)",
+      "Largo total: 908 mm",
+      "Largo cañón: 18,5\"",
+      "Capacidad: 10 tiros",
+      "Paso de estrías: 1:10",
+      "Peso: 3.486 g",
+      "Color: Arena",
+      "Procedencia: Estados Unidos"
+    ],
+    "precio": 1890000,
+    "moneda": "CLP",
+    "stock_fisico": 6,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/mossbe4rg-mvp-e1712758684459.jpg",
+      "/img/productos/08-Mossberg-MVP-light-.308-18-pul-1.jpg",
+      "/img/productos/08-Mossberg-MVP-light-.308-18-pul-2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-024",
+    "nombre": "Bergara B14 HMR .300 Win Mag / 26\" / 5 Tiros",
+    "marca": "Bergara",
+    "descripcion": "Fusil de alto rendimiento diseñado tanto para caza mayor como para tiro deportivo de precisión. Incorpora cañón de 26 pulgadas y gatillo regulable curvo Bergara que garantiza un disparo seco y limpio.",
+    "especificaciones": [
+      "Tipo: Fusil",
+      "Calibre: .300 Win Mag",
+      "Acción: Repetición",
+      "Largo total: 1.200 mm",
+      "Largo cañón: 26\"",
+      "Capacidad: 5 tiros",
+      "Paso de estrías: 1:10",
+      "Peso: 4.500 g",
+      "Color: Pavonado",
+      "Procedencia: España"
+    ],
+    "precio": 1699900,
+    "moneda": "CLP",
+    "stock_fisico": 5,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/bergara%20B14-HMR-RIFLE-3-e1700668931198.jpg",
+      "/img/productos/B14-HMR-RIFLE-1.jpg",
+      "/img/productos/B14-HMR-RIFLE-2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-025",
+    "nombre": "CZ 600 MDT Grey .308 Win / 24\" / 10 Tiros",
+    "marca": "CZ",
+    "descripcion": "Rifle de precisión con chasis MDT en acabado Grey Cerakote y cañón pesado martillado en frío. Cuenta con culata y empuñadura ajustables, rieles Picatinny, M-LOK y Arca-Swiss, y precisión garantizada sub-0,75 MOA para tiro de largo alcance.",
+    "especificaciones": [
+      "Tipo: Fusil",
+      "Calibre: .308 Win",
+      "Acción: Repetición",
+      "Largo total: 1.125 mm",
+      "Largo cañón: 24\"",
+      "Capacidad: 10 tiros",
+      "Peso: 5.300 g",
+      "Color: Grey Cerakote",
+      "Incluye: 1 cargador",
+      "Procedencia: República Checa"
+    ],
+    "precio": 4895000,
+    "moneda": "CLP",
+    "stock_fisico": 4,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CZ-600-MDT-Grey.jpg",
+      "/img/productos/CZ-600-MDT-GREY-05-scaled.jpg",
+      "/img/productos/CZ-600-MDT-GREY-06-scaled.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-026",
+    "nombre": "Rossi Puma Gold .38 SPL / .357 Mag / 20\" / 10 Tiros",
+    "marca": "Rossi",
+    "descripcion": "Carabina de palanca versátil en acabado Gold, ideal para tiro deportivo, actividades recreativas, competiciones y caza. Combina culata de madera tradicional con capacidad para 10 tiros.",
+    "especificaciones": [
+      "Tipo: Carabina",
+      "Calibre: .38 SPL / .357 Mag",
+      "Acción: Palanca",
+      "Largo cañón: 20\"",
+      "Capacidad: 10 tiros",
+      "Culata: Madera",
+      "Acabado: Gold",
+      "Procedencia: Brasil"
+    ],
+    "precio": 1398000,
+    "moneda": "CLP",
+    "stock_fisico": 8,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Rossi-Puma-Gold-e1704750360625.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-027",
+    "nombre": "Smith & Wesson Modelo 1854 .30-30 Win / 20\" / 6 Tiros",
+    "marca": "Smith & Wesson",
+    "descripcion": "Carabina de palanca que fusiona la estética clásica con ingeniería moderna. Destaca por su culata y guardamanos de nogal americano texturizado, receptor de acero inoxidable con acabado negro Armornite, cañón roscado de 20 pulgadas, palanca de bucle grande, riel Picatinny integrado y miras XS Sights.",
+    "especificaciones": [
+      "Tipo: Carabina",
+      "Calibre: .30-30 Win",
+      "Acción: Palanca",
+      "Largo cañón: 20\"",
+      "Capacidad: 6 tiros",
+      "Peso: 3.400 g",
+      "Color: Madera / Negro Armornite",
+      "Procedencia: Estados Unidos"
+    ],
+    "precio": 3300000,
+    "moneda": "CLP",
+    "stock_fisico": 5,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CARABINA%20SMITH%20&%20WESSON%20MODELO%201854.jpg",
+      "/img/productos/CARABINA%20SMITH%20&%20WESSON1854%2030-30%202.jpg",
+      "/img/productos/CARABINA%20SMITH%20&%20WESSON%201854%2030-30%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-028",
+    "nombre": "Rossi Puma Classic Pavonado .38 SPL / .357 Mag / 20\" / 10 Tiros",
+    "marca": "Rossi",
+    "descripcion": "Carabina de palanca en acabado pavonado clásico con culata de madera, diseñada para ofrecer fiabilidad y versatilidad en tiro deportivo, competiciones y caza.",
+    "especificaciones": [
+      "Tipo: Carabina",
+      "Calibre: .38 SPL / .357 Mag",
+      "Acción: Palanca",
+      "Largo cañón: 20\"",
+      "Capacidad: 10 tiros",
+      "Culata: Madera",
+      "Color: Pavonado",
+      "Procedencia: Brasil"
+    ],
+    "precio": 1199800,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/ROSSI_PUMA-CLASIC_BLACK-1-e1704808237225.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-029",
+    "nombre": "Smith & Wesson Modelo 1854 Stealth Hunter .357 Mag / 16,3\" / 8 Tiros",
+    "marca": "Smith & Wesson",
+    "descripcion": "Rifle táctico de palanca de diseño moderno equipado con riel Picatinny extendido para ópticas, guardamanos modular para accesorios y mira HIVIZ H3 de alta visibilidad en condiciones diurnas y de poca luz.",
+    "especificaciones": [
+      "Tipo: Carabina",
+      "Calibre: .357 Magnum",
+      "Acción: Palanca (repetición)",
+      "Largo cañón: 16,3\"",
+      "Capacidad: 8 tiros",
+      "Peso: 2.950 g",
+      "Color: Pavonado",
+      "Procedencia: Estados Unidos"
+    ],
+    "precio": 2850000,
+    "moneda": "CLP",
+    "stock_fisico": 6,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Carabina-Smith-Wesson-modelo-1854-STEALTH-.jpg",
+      "/img/productos/Carabina-Smith-Wesson-modelo-1854-STEALTH-HUN.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-030",
+    "nombre": "Rossi Puma Classic Inox .38 SPL / .357 Mag / 20\" / 10 Tiros",
+    "marca": "Rossi",
+    "descripcion": "Carabina de palanca en acabado acero inoxidable de alta resistencia con culata de madera, ideal para tiro deportivo, competiciones y actividades al aire libre.",
+    "especificaciones": [
+      "Tipo: Carabina",
+      "Calibre: .38 SPL / .357 Mag",
+      "Acción: Palanca",
+      "Largo cañón: 20\"",
+      "Capacidad: 10 tiros",
+      "Culata: Madera",
+      "Acabado: Inox",
+      "Procedencia: Brasil"
+    ],
+    "precio": 1298000,
+    "moneda": "CLP",
+    "stock_fisico": 7,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Rossi-Puma-Clasic-Inox-e1704808672907.jpg",
+      "/img/productos/Carabina-CBC-Puma-44-20-Inox-768x768-1.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-016",
+    "nombre": "Savage Mark II G .22 LR / 21\" / 10 Tiros",
+    "marca": "Savage",
+    "descripcion": "Rifle de repetición equipado con tecnología AccuTrigger y cañón de acero de 21 pulgadas con estriado de botón para máxima precisión. Equilibrado sobre una culata de madera dura e incluye cargador de caja desmontable de 10 tiros.",
+    "especificaciones": [
+      "Tipo: Rifle",
+      "Calibre: .22 LR",
+      "Acción: Repetición",
+      "Largo total: 1.000 mm",
+      "Largo cañón: 21\"",
+      "Capacidad: 10 tiros",
+      "Paso de estrías: 1:16",
+      "Peso: 2.490 g",
+      "Color: Pavonado",
+      "Procedencia: Canadá"
+    ],
+    "precio": 689000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Rifle-Savage-Mark-II-G-1-1-e1700833586708.jpg",
+      "/img/productos/Rifle-Savage-Mark-II-G-Madera-cal.22-1.jpg",
+      "/img/productos/Rifle-Savage-Mark-II-G-Madera-cal.2-3.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-017",
+    "nombre": "Smith & Wesson M&P 15-22 .22 LR / 16,5\" / 25 Tiros",
+    "marca": "Smith & Wesson",
+    "descripcion": "Rifle semiautomático táctico con guardamanos delgado de 10\" con sistema Magpul M-LOK para acoplar accesorios fácilmente. Incluye panel de riel M-LOK de 2\" y miras plegables Magpul MBUS delanteras y traseras extraíbles.",
+    "especificaciones": [
+      "Tipo: Rifle",
+      "Calibre: .22 LR",
+      "Acción: Semiautomático",
+      "Largo total: 855 mm",
+      "Largo cañón: 16,5\"",
+      "Capacidad: 25 tiros",
+      "Paso de estrías: 1:15",
+      "Peso: 2.100 g",
+      "Color: Pavonado",
+      "Procedencia: Estados Unidos"
+    ],
+    "precio": 980000,
+    "moneda": "CLP",
+    "stock_fisico": 8,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/MP-15-22-2-e1700840718673.jpg",
+      "/img/productos/Smith%20&%20Wesson%20M&P%2015-22.jpg",
+      "/img/productos/02-Rifle-Smith-Wesson-MP%C2%AE15-22-SPORT%E2%84%A2-calibre-.22LR.jpg",
+      "/img/productos/03Rifle-Smith-Wesson-MP%C2%AE15-22-SPORT%E2%84%A2-calibre-.22LR.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-018",
+    "nombre": "Tippmann M4-22 Elite L Cañón Fluted .22 LR / 16\" / 25 Tiros",
+    "marca": "Tippmann",
+    "descripcion": "Rifle táctico semiautomático premium con receptores superior e inferior de aluminio y compatibilidad con especificaciones Mil-Spec para accesorios de plataforma AR-15. Diseñado para competencias, entrenamiento y tiro recreativo.",
+    "especificaciones": [
+      "Tipo: Rifle",
+      "Calibre: .22 LR",
+      "Acción: Semiautomático",
+      "Largo total: 790 mm",
+      "Largo cañón: 16\"",
+      "Capacidad: 25 tiros",
+      "Paso de estrías: 1:16",
+      "Peso: 2.580 g",
+      "Color: Pavonado",
+      "Procedencia: Estados Unidos"
+    ],
+    "precio": 1399900,
+    "moneda": "CLP",
+    "stock_fisico": 7,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Rifle-Tippmann-M4-Elite-con-canon-estriado-calibre-.22-Lr-1-.jpg",
+      "/img/productos/01-Rifle-Tippmann-M4-Elite-con-canon-estriado-calibre-.22-Lr.jpg",
+      "/img/productos/02-Tippmann-M4-Elite-con-canon-estriado-calibre-.22-Lr.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-019",
+    "nombre": "Bergara BXR Acero .22 LR / 16,5\" / 10 Tiros",
+    "marca": "Bergara",
+    "descripcion": "Rifle semiautomático de alta precisión diseñado tanto para caza menor como para tiro deportivo de competición. Compatible con componentes estándar Ruger 10/22 y acabado en acero pavonado de alta durabilidad.",
+    "especificaciones": [
+      "Tipo: Rifle",
+      "Calibre: .22 LR",
+      "Acción: Semiautomático",
+      "Largo total: 880 mm",
+      "Largo cañón: 16,5\"",
+      "Capacidad: 10 tiros",
+      "Paso de estrías: 1:16",
+      "Peso: 2.300 g",
+      "Color: Pavonado",
+      "Procedencia: España"
+    ],
+    "precio": 1100000,
+    "moneda": "CLP",
+    "stock_fisico": 9,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Bergara-B14-BXR-Acero-3-e1700690110186.jpg",
+      "/img/productos/Bergara-B14-BXR-Acero-1.jpg",
+      "/img/productos/Bergara-B14-BXR-Acero-2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-020",
+    "nombre": "Bergara B14 R Carbono .22 LR / 18\" / 10 Tiros",
+    "marca": "Bergara",
+    "descripcion": "Rifle de entrenamiento y competición de largo alcance desarrollado bajo la plataforma Remington 700, compatible con accesorios, disparadores y montajes estándar. Cuenta con acción push-feed con extractores duales y cargador desmontable de tamaño completo.",
+    "especificaciones": [
+      "Tipo: Rifle",
+      "Calibre: .22 LR",
+      "Acción: Repetición",
+      "Largo total: 960 mm",
+      "Largo cañón: 18\"",
+      "Capacidad: 10 tiros",
+      "Paso de estrías: 1:16",
+      "Peso: 4.100 g",
+      "Color: Pavonado",
+      "Procedencia: España"
+    ],
+    "precio": 1899900,
+    "moneda": "CLP",
+    "stock_fisico": 6,
+    "stock_reservado": 0,
+    "categoria": "Armas de fuego",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/bergara-b14r-carbon-disponible-scaled-e1719595638558.jpg",
+      "/img/productos/Bergara-B14-R-Trainer-Carbon-1.jpg",
+      "/img/productos/Bergara-B14-R-Trainer-Carbon-2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-031",
+    "nombre": "Fiocchi 9 mm FMJ 124 Gr (50 Unidades)",
+    "marca": "Fiocchi",
+    "descripcion": "Munición de fuego central calibre 9 mm Full Metal Jacket de 124 grains, fabricada con altos estándares de calidad para ofrecer precisión y rendimiento constante en entrenamiento y tiro deportivo.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: 9 mm",
+      "Peso punta: 124 gr",
+      "Estilo: FMJ",
+      "Cantidad por caja: 50 unidades"
+    ],
+    "precio": 40000,
+    "moneda": "CLP",
+    "stock_fisico": 30,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Fiocchi%209%20mm.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-032",
+    "nombre": "CCI Mini-Mag .22 LR 40 Gr (100 Unidades)",
+    "marca": "CCI",
+    "descripcion": "Munición calibre .22 LR de alta velocidad con pólvora de combustión limpia que minimiza la acumulación de residuos en el cañón y garantiza una alimentación confiable.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: .22 LR",
+      "Peso punta: 40 gr",
+      "Estilo: Punta redonda chapada en cobre",
+      "Velocidad: 1.235 FPS",
+      "Cantidad por caja: 100 unidades"
+    ],
+    "precio": 30000,
+    "moneda": "CLP",
+    "stock_fisico": 40,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CCI%20MINI%20MAG%20CAL.%2022%20LR%2040%20GR.png",
+      "/img/productos/CCI%20MINI%20MAG%20CAL.%2022%20LR%2040%20GR.%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-033",
+    "nombre": "Magtech 9 mm FMJ 124 Gr (50 Unidades)",
+    "marca": "Magtech",
+    "descripcion": "Munición deportiva calibre 9 mm Full Metal Jacket ensamblada con componentes de alta calidad para tiro recreativo y práctica de precisión con desempeño uniforme disparo tras disparo.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: 9 mm",
+      "Peso punta: 124 gr",
+      "Estilo: FMJ",
+      "Velocidad: 1.135 FPS",
+      "Energía: 330 ft. lbs.",
+      "Cantidad por caja: 50 unidades"
+    ],
+    "precio": 40000,
+    "moneda": "CLP",
+    "stock_fisico": 35,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/MAGTECH%209MM%20FMJ%20124%20FR.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-034",
+    "nombre": "Federal Personal Defense .22 LR 29 Gr (50 Unidades)",
+    "marca": "Federal",
+    "descripcion": "Munición calibre .22 LR de punta hueca de 29 grains diseñada específicamente para defensa personal y rendimiento confiable en armas cortas.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: .22 LR",
+      "Peso punta: 29 gr",
+      "Estilo: Punta hueca (Hollow Point)",
+      "Cantidad por caja: 50 unidades"
+    ],
+    "precio": 16000,
+    "moneda": "CLP",
+    "stock_fisico": 25,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/FEDERAL%20PERSONAL%20DEFENSE%20CAL.22%20LR%2029%20GR.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-035",
+    "nombre": "Sellier & Bellot 9 mm FMJ 124 Gr (50 Unidades)",
+    "marca": "Sellier & Bellot",
+    "descripcion": "Cartucho calibre 9 mm con núcleo de plomo estándar y camisa metálica completa (FMJ), ideal para sesiones de entrenamiento y tiro al blanco.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: 9 mm",
+      "Peso punta: 124 gr",
+      "Estilo: FMJ",
+      "Cantidad por caja: 50 unidades"
+    ],
+    "precio": 40000,
+    "moneda": "CLP",
+    "stock_fisico": 30,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/SELLIER%20&%20BELLOT%20CAL.9%20MM%20FMJ%20124%20GR.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-036",
+    "nombre": "Fiocchi F300 .22 LR 40 Gr (50 Unidades)",
+    "marca": "Fiocchi",
+    "descripcion": "Munición calibre .22 LR de 40 grains desarrollada para tiro deportivo y práctica de precisión con encendido confiable y trayectoria estable.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: .22 LR",
+      "Peso punta: 40 gr",
+      "Cantidad por caja: 50 unidades"
+    ],
+    "precio": 12000,
+    "moneda": "CLP",
+    "stock_fisico": 45,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/FIOCCHI%20F300%20CAL.22LR%2040%20GR.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-037",
+    "nombre": "CCI Shotshell Perdigones .22 LR 31 Gr (20 Unidades)",
+    "marca": "CCI",
+    "descripcion": "Cartucho de perdigones finos en calibre .22 LR diseñado para control de plagas y caza menor a corta distancia con patrones de dispersión consistentes.",
+    "especificaciones": [
+      "Tipo: Perdigones (Shotshell)",
+      "Calibre: .22 LR",
+      "Peso carga: 31 gr",
+      "Velocidad: 1.000 FPS",
+      "Cantidad por caja: 20 unidades"
+    ],
+    "precio": 18000,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CCI%20SHOTSHELL-CAL-22-31-GR_%20PERDIGONES.jpg",
+      "/img/productos/CCI%20SHOTSHELL%20PERDIGONES.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-038",
+    "nombre": "Fiocchi 9 mm FMJ 115 Gr (50 Unidades)",
+    "marca": "Fiocchi",
+    "descripcion": "Munición de fuego central calibre 9 mm Full Metal Jacket de 115 grains, equilibrada para tiro deportivo y entrenamiento continuo con excelente agrupación.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: 9 mm",
+      "Peso punta: 115 gr",
+      "Estilo: FMJ",
+      "Cantidad por caja: 50 unidades"
+    ],
+    "precio": 40000,
+    "moneda": "CLP",
+    "stock_fisico": 30,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Fiocchi%209%20mm%20fmj%20115%20gr.png",
+      "/img/productos/Fiocchi%209%20mm%20fmj%20115%20gr%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-039",
+    "nombre": "Fiocchi Fogueo .380 P.A.K. (50 Unidades)",
+    "marca": "Fiocchi",
+    "descripcion": "Cartucho de fogueo con cierre en estrella de seis pliegues sin proyectil, fabricado en Italia para reproducir la detonación sonora de un arma de fuego de forma segura.",
+    "especificaciones": [
+      "Tipo: Fogueo",
+      "Calibre: .380 P.A.K.",
+      "Medidas: 9,4 mm x 16,0 mm",
+      "Cantidad por caja: 50 unidades",
+      "Procedencia: Italia"
+    ],
+    "precio": 30000,
+    "moneda": "CLP",
+    "stock_fisico": 25,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Fiocci-380-R-Blanc.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-040",
+    "nombre": "Barrett .416 452 Gr MTAC (10 Unidades)",
+    "marca": "Barrett",
+    "descripcion": "Munición de precisión de largo alcance cargada con punta de latón MTAC Cutting Edge de 452 grains, diseñada para ofrecer bajo coeficiente de arrastre y precisión sub-MOA a distancias extremas.",
+    "especificaciones": [
+      "Tipo: Bala",
+      "Calibre: .416 Barrett",
+      "Peso punta: 452 gr",
+      "Punta: Latón MTAC",
+      "Cantidad por caja: 10 unidades"
+    ],
+    "precio": 165000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/ammo_416_barrett-scaled-e1700836226204.jpg",
+      "/img/productos/barrett%20cal%20416%20452%20gr.jpg",
+      "/img/productos/barret%20cal%20416%20452gr2.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-041",
+    "nombre": "Fiocchi VIP 1 Cal. 12 / 32 Gr (25 Unidades)",
+    "marca": "Fiocchi",
+    "descripcion": "Cartucho de escopeta calibre 12 de 32 gramos reconocido en torneos de caza menor por su velocidad, plomeo uniforme y alto desempeño balístico.",
+    "especificaciones": [
+      "Tipo: Cartucho",
+      "Calibre: .12",
+      "Carga: 32 gr",
+      "Perdigón: 7.5 / 9.5",
+      "Cantidad por caja: 25 unidades"
+    ],
+    "precio": 16500,
+    "moneda": "CLP",
+    "stock_fisico": 50,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/fiocchi%20vip%201%20cal.12%2032%20gr.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-042",
+    "nombre": "GB Caza Cal. 16 / 28 Gr (25 Unidades)",
+    "marca": "GB",
+    "descripcion": "Cartucho de escopeta calibre 16 fabricado en España bajo estrictas normas europeas de seguridad, con carga de 28 gramos ideal para jornadas de caza menor.",
+    "especificaciones": [
+      "Tipo: Cartucho",
+      "Calibre: 16 Gauge",
+      "Carga: 28 gr",
+      "Perdigón: 5 / 7.5",
+      "Cantidad por caja: 25 unidades",
+      "Procedencia: España"
+    ],
+    "precio": 16000,
+    "moneda": "CLP",
+    "stock_fisico": 35,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/gb%20caza%20cal%2016%2028%20gr.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-043",
+    "nombre": "Saga Gold Cal. 16 / 28 Gr (25 Unidades)",
+    "marca": "Saga",
+    "descripcion": "Cartucho de escopeta calibre 16 de la línea Gold con carga de 28 gramos de perdigón, diseñado para ofrecer regularidad y alcance efectivo en caza.",
+    "especificaciones": [
+      "Tipo: Cartucho",
+      "Calibre: 16 Gauge",
+      "Carga: 28 gr",
+      "Perdigón: 5 / 7.5",
+      "Cantidad por caja: 25 unidades"
+    ],
+    "precio": 14000,
+    "moneda": "CLP",
+    "stock_fisico": 40,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/saga%20gold%20cal.16%2028%20gr.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-044",
+    "nombre": "GB Brenneke Caza Mayor Cal. 12/70 / 32 Gr (10 Unidades)",
+    "marca": "GB",
+    "descripcion": "Cartucho tipo bala Brenneke calibre 12/70 de 32 gramos ensamblado con pólvoras seleccionadas para maximizar la precisión, el poder de parada y el cuidado del cañón de la escopeta.",
+    "especificaciones": [
+      "Tipo: Cartucho bala (Brenneke)",
+      "Calibre: .12 (12/70)",
+      "Carga: 32 gr",
+      "Largo: 26 mm",
+      "Cantidad por caja: 10 unidades"
+    ],
+    "precio": 28000,
+    "moneda": "CLP",
+    "stock_fisico": 25,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/gb%20brenneke%20caza%20mayor%20cal%2012%2070%2026%20mm%2032%20gr.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-045",
+    "nombre": "Tec Trap Cal. 12 / 32 Gr (25 Unidades)",
+    "marca": "Tec",
+    "descripcion": "Cartucho calibre 12 de alta velocidad con carga de 32 gramos, recomendado para tiradores competitivos y caza de aves con dispersión controlada.",
+    "especificaciones": [
+      "Tipo: Cartucho",
+      "Calibre: .12",
+      "Carga: 32 gr",
+      "Perdigón: 5 / 7.5 / 9",
+      "Cantidad por caja: 25 unidades"
+    ],
+    "precio": 15500,
+    "moneda": "CLP",
+    "stock_fisico": 50,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/TEC%20TRAP%20CAL%2012%2032%20GR.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-046",
+    "nombre": "Saga Export Cal. 12 / 28 Gr (25 Unidades)",
+    "marca": "Saga",
+    "descripcion": "Cartucho calibre 12 de 28 gramos desarrollado para brindar un plomeo compacto y un retroceso suave en jornadas prolongadas de tiro y caza.",
+    "especificaciones": [
+      "Tipo: Cartucho",
+      "Calibre: .12",
+      "Carga: 28 gr",
+      "Perdigón: 5 / 7.5 / 8 / 9",
+      "Cantidad por caja: 25 unidades"
+    ],
+    "precio": 16000,
+    "moneda": "CLP",
+    "stock_fisico": 45,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/SAGA%20EXPORT%20CA%2012%20MUN%2028%20GR.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-047",
+    "nombre": "Maxan Cartucho Antimotín Postas de Goma Cal. 12/70 (10 Unidades)",
+    "marca": "Maxan",
+    "descripcion": "Cartucho calibre 12/70 cargado con postas de goma de letalidad reducida, diseñado para fines disuasivos, control y defensa con impacto no penetrante.",
+    "especificaciones": [
+      "Tipo: Cartucho postas de goma",
+      "Calibre: .12 (12/70)",
+      "Uso: Disuasivo / Letalidad reducida",
+      "Cantidad por caja: 10 unidades"
+    ],
+    "precio": 48000,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CARTUCHO%20ANTIMONTIN%20DE%20GOMA%20CAL%2012%2070%20MM.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-048",
+    "nombre": "Tec VIP 1 Cal. 20 / 26 Gr (25 Unidades)",
+    "marca": "Tec",
+    "descripcion": "Cartucho de escopeta en calibre 20 con carga de 26 gramos, optimizado para caza menor y competencias de tiro al vuelo con bajo retroceso.",
+    "especificaciones": [
+      "Tipo: Cartucho",
+      "Calibre: .20",
+      "Carga: 26 gr",
+      "Perdigón: 5 / 7.5 / 9",
+      "Cantidad por caja: 25 unidades"
+    ],
+    "precio": 15000,
+    "moneda": "CLP",
+    "stock_fisico": 40,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/tec%20vip%201%20cal%2020%2026%20gr.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-049",
+    "nombre": "Kaiser Fogueo 9 mm P.A.K. (50 Unidades)",
+    "marca": "Kaiser",
+    "descripcion": "Cartuchos de fogueo calibre 9 mm P.A.K. sin proyectil que generan detonación sonora realista para pistolas de fogueo y entrenamiento.",
+    "especificaciones": [
+      "Tipo: Fogueo",
+      "Calibre: 9 mm P.A.K.",
+      "Medidas: 22 mm x 9 mm",
+      "Cantidad por caja: 50 unidades",
+      "Procedencia: Turquía"
+    ],
+    "precio": 30000,
+    "moneda": "CLP",
+    "stock_fisico": 30,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/kaiser%209%20mm%20p.a.k.jpg",
+      "/img/productos/kaiser%209%20mm%20p.a.k%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-050",
+    "nombre": "Maxxtech Fogueo .22 Largo (100 Unidades)",
+    "marca": "Maxxtech",
+    "descripcion": "Munición de fogueo calibre .22 Largo sin proyectil, fabricada en Bosnia para revólveres y pistolas de salva compatibles.",
+    "especificaciones": [
+      "Tipo: Fogueo",
+      "Calibre: .22 Largo",
+      "Medidas: 5,6 mm x 15,0 mm",
+      "Cantidad por caja: 100 unidades",
+      "Procedencia: Bosnia"
+    ],
+    "precio": 22000,
+    "moneda": "CLP",
+    "stock_fisico": 35,
+    "stock_reservado": 0,
+    "categoria": "Munición",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/maxxtech%20cal%2022%20largo.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-051",
+    "nombre": "Cuchillo Automático Negro con Funda F183",
+    "marca": "Genérico",
+    "descripcion": "Navaja automática de salida frontal (OTF) diseñada para acción rápida y máxima funcionalidad. Equipada con hoja resistente y funda incluida para colección o uso deportivo autorizado.",
+    "especificaciones": [
+      "Tipo: Cuchillo automático (OTF)",
+      "Largo hoja: 8,7 cm",
+      "Grosor hoja: 3 mm",
+      "Color: Negro",
+      "Incluye: Funda"
+    ],
+    "precio": 16000,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/cuchillo%20automatico%20negro%20con%20funda%20f183.png",
+      "/img/productos/cuchillo%20automatico%20negro%20con%20funda%20f183%202.png",
+      "/img/productos/cuchillo%20automatico%20negro%20con%20funda%20f183%203.png",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-052",
+    "nombre": "Cuchillo Daga Muela Caribú 205 mm",
+    "marca": "Muela",
+    "descripcion": "Cuchillo tipo daga fabricado en España por Muela, especialmente indicado para caza y remate, con empuñadura de madera y funda de cuero incluida.",
+    "especificaciones": [
+      "Tipo: Daga",
+      "Largo hoja: 205 mm",
+      "Empuñadura: Madera",
+      "Incluye: Funda de cuero",
+      "Procedencia: España"
+    ],
+    "precio": 140000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Cuchillo%20Muela%20Caribu%20205mm.png",
+      "/img/productos/Muela-Caribu-1.jpg",
+      "/img/productos/Muela-Caribu-2.jpg",
+      "/img/productos/Muela-Caribu-3.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-053",
+    "nombre": "Cuchillo de Supervivencia HK205 180 mm",
+    "marca": "Air Force",
+    "descripcion": "Cuchillo de supervivencia equipado con brújula integrada para orientación en terreno rural, actividades al aire libre y campamento. Incluye funda de cuero sintético.",
+    "especificaciones": [
+      "Tipo: Cuchillo de supervivencia",
+      "Largo hoja: 180 mm",
+      "Grosor hoja: 2 mm",
+      "Empuñadura: Sintética",
+      "Incluye: Funda sintética",
+      "Procedencia: China"
+    ],
+    "precio": 12000,
+    "moneda": "CLP",
+    "stock_fisico": 25,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CUCHILLO%20Hk%20205%20180%20mm.png",
+      "/img/productos/HK205%20180%20mm.jpg",
+      "/img/productos/HK205-3.jpg",
+      "/img/productos/HK205-4.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-054",
+    "nombre": "Cuchillo Muela Tornado 18N 180 mm",
+    "marca": "Muela",
+    "descripcion": "Cuchillo táctico y de caza con hoja negra de acero inoxidable y filo parcialmente aserrado, empuñadura ergonómica de polímero rígido negro y vaina de cuero con pasador para cinturón.",
+    "especificaciones": [
+      "Tipo: Cuchillo",
+      "Largo hoja: 180 mm",
+      "Hoja: Acero inoxidable negro aserrado",
+      "Empuñadura: Polímero rígido negro",
+      "Incluye: Vaina de cuero",
+      "Procedencia: España"
+    ],
+    "precio": 130000,
+    "moneda": "CLP",
+    "stock_fisico": 12,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Cuchillo%20Muela%20Tornado%2018N180mm.png",
+      "/img/productos/Muela-Tornado-18N-1.jpg",
+      "/img/productos/Muela-Tornado-18N-2.jpg",
+      "/img/productos/Muela-Tornado-18N-3.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-055",
+    "nombre": "Navaja Manopla X71",
+    "marca": "Cuñi",
+    "descripcion": "Navaja con empuñadura tipo manopla de acero con cachas de madera en ambos lados y clip metálico para enganchar en cinturón o bolsillo.",
+    "especificaciones": [
+      "Tipo: Navaja",
+      "Largo hoja: 87 mm",
+      "Empuñadura: Acero y madera",
+      "Procedencia: China"
+    ],
+    "precio": 13900,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/navaja%20manopla%20x71.png",
+      "/img/productos/navaja%20manopla%20x71%202.png",
+      "/img/productos/navaja%20manopla%20x71%203.png",
+      "/img/productos/navaja%20manopla%20x71%204.png"
+    ]
+  },
+  {
+    "sku": "BUH-056",
+    "nombre": "Manopla Táctica Mango Tipo Granada D22",
+    "marca": "Cuñi",
+    "descripcion": "Manopla metálica con diseño ergonómico texturizado tipo granada que proporciona un agarre firme y antideslizante.",
+    "especificaciones": [
+      "Tipo: Manopla",
+      "Diseño: Texturizado tipo granada"
+    ],
+    "precio": 8000,
+    "moneda": "CLP",
+    "stock_fisico": 30,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/manopla%20con%20mango%20tipo%20granada%20d%2022.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-057",
+    "nombre": "Machete Buffalo River Yukon Outfitter",
+    "marca": "Buffalo River",
+    "descripcion": "Machete ambidiestro de la línea Survival equipado con hoja con filo y sierra dorsal, cordón de seguridad para la muñeca y funda resistente de color negro.",
+    "especificaciones": [
+      "Tipo: Machete",
+      "Características: Filo y sierra, ambidiestro",
+      "Incluye: Funda negra y cordón de muñeca"
+    ],
+    "precio": 38000,
+    "moneda": "CLP",
+    "stock_fisico": 15,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Machete%20Buffalo%20River%20Yukon%20Outfite.png",
+      "/img/productos/Machete%20Buffalo%20River%20Yukon%20Outfite%202.png",
+      "/img/productos/Machete%20Buffalo%20River%20Yukon%20Outfite%203.png",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-058",
+    "nombre": "Machete Nepalés Kukri Artesanal 400 mm",
+    "marca": "Khukuri",
+    "descripcion": "Cuchillo tradicional Kukri fabricado en Nepal con hoja curva de acero inoxidable de 40 cm y empuñadura combinada de acero y madera. Incluye funda de cuero.",
+    "especificaciones": [
+      "Tipo: Machete / Kukri",
+      "Largo hoja: 400 mm",
+      "Material hoja: Acero inoxidable",
+      "Empuñadura: Acero y madera",
+      "Peso: 1.180 g",
+      "Incluye: Funda de cuero",
+      "Procedencia: Nepal"
+    ],
+    "precio": 89900,
+    "moneda": "CLP",
+    "stock_fisico": 8,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Machete%20Nepales%20tipo%20KUKRI%20de%20la%20casa%20Khukuri.png",
+      "/img/productos/Machete%20Nepales%20tipo%20KUKRI%20de%20la%20casa%20Khukuri%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-059",
+    "nombre": "Multiherramienta Leatherman Juice XE6",
+    "marca": "Leatherman",
+    "descripcion": "Herramienta multiusos compacta y robusta de la línea Juice, ideal para actividades al aire libre, campamento y reparaciones ligeras, equipada con navaja, alicates, destornilladores y sacacorchos.",
+    "especificaciones": [
+      "Tipo: Multiherramienta",
+      "Línea: Juice XE6",
+      "Uso: Campamento y utilidad diaria"
+    ],
+    "precio": 128000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Multiherramientas-Letherman-Juice-XE6.jpg",
+      "/img/productos/01-Multiherramientas-Letherman-Juice-XE6.jpg",
+      "/img/productos/02-Multiherramientas-Letherman-Juice-XE6.jpg",
+      "/img/productos/03-Multiherramientas-Letherman-Juice-XE6.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-060",
+    "nombre": "Hacha de Mano Táctica ZF001",
+    "marca": "Genérico",
+    "descripcion": "Hacha de mano ligera y equilibrada con hoja de afilado extremo y mango sintético de polímero ultraligero de alta resistencia, ideal para campamento y corte de leña pequeña. Incluye funda protectora.",
+    "especificaciones": [
+      "Tipo: Hacha de mano",
+      "Empuñadura: Polímero sintético ultraligero",
+      "Incluye: Funda",
+      "Procedencia: China"
+    ],
+    "precio": 18000,
+    "moneda": "CLP",
+    "stock_fisico": 18,
+    "stock_reservado": 0,
+    "categoria": "Armas blancas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Hacha%20de%20mano%20ZF001.png",
+      "/img/productos/Hacha%20de%20mano%20ZF001%202.jpg",
+      "/img/productos/Hacha%20de%20mano%20ZF001%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-071",
+    "nombre": "Funda Zlip B19 49\"",
+    "marca": "Zlip",
+    "descripcion": "Funda para arma larga construida con exterior de nylon resistente e interior con acolchado grueso de espuma recubierto de franela. Cuenta con bordes reforzados, cierre zipper, bolsillo lateral para munición o accesorios, manilla de transporte, correa ajustable al hombro y anillos metálicos.",
+    "especificaciones": [
+      "Tipo: Funda arma larga",
+      "Largo: 49\"",
+      "Material: Nylon acolchado con franela",
+      "Incluye: Correa ajustable y bolsillo lateral"
+    ],
+    "precio": 29900,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Zlip%20B19%2049%E2%80%B3.jpg",
+      "/img/productos/Zlip%20B19%2049%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-072",
+    "nombre": "Estuche Rígido Gamo 49\"",
+    "marca": "Gamo",
+    "descripcion": "Funda rígida robusta en color verde caza con inserciones de goma negra y 125 cm de longitud. Su interior forrado de pelo proporciona máxima protección durante el transporte de carabinas y rifles.",
+    "especificaciones": [
+      "Tipo: Funda rígida arma larga",
+      "Longitud: 125 cm (49\")",
+      "Interior: Forrado de pelo",
+      "Color: Verde caza con detalles negros"
+    ],
+    "precio": 60000,
+    "moneda": "CLP",
+    "stock_fisico": 12,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Gamo%20r%C3%ADgido%20de%2049%E2%80%B3.jpg",
+      "/img/productos/Gamo%20r%C3%ADgido%20de%2049%E2%80%B3%202.jpg",
+      "/img/productos/Gamo%20r%C3%ADgido%20de%2049%E2%80%B3%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-073",
+    "nombre": "Funda Allen Graham Real Tree Edge 46\"",
+    "marca": "Allen",
+    "descripcion": "Estuche para rifle o escopeta de 46 pulgadas fabricado en poliéster duradero de 600 Denier con acolchado grueso de protección y correa de malla de 1,5 pulgadas para facilitar su transporte.",
+    "especificaciones": [
+      "Tipo: Funda arma larga",
+      "Largo: 46\"",
+      "Material: Poliéster 600D acolchado",
+      "Acabado: Camuflaje Real Tree Edge"
+    ],
+    "precio": 30000,
+    "moneda": "CLP",
+    "stock_fisico": 15,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/allen-company-46-graham-rifle-case-realtree-edge-camo.jpg",
+      "/img/productos/allen-company-46-graham-rifle-case-realtree-edge-camo-1.jpeg",
+      "/img/productos/allen-company-46-graham-rifle-case-realtree-edge-camo-2.jpeg",
+      "/img/productos/allen-company-46-graham-rifle-case-realtree-edge-camo-3.jpeg"
+    ]
+  },
+  {
+    "sku": "BUH-074",
+    "nombre": "Funda Zlip B19 Verde 49\"",
+    "marca": "Zlip",
+    "descripcion": "Funda acolchada en color verde para rifle o carabina con exterior de nylon, interior recubierto de franela suave, bolsillo lateral con cierre para accesorios, manilla y correa ajustable al hombro.",
+    "especificaciones": [
+      "Tipo: Funda arma larga",
+      "Modelo: B19",
+      "Dimensiones: 125 cm x 28 cm x 4,6 cm",
+      "Material: Nylon y espuma con franela",
+      "Color: Verde"
+    ],
+    "precio": 29900,
+    "moneda": "CLP",
+    "stock_fisico": 18,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Funda%20Zlip%20B19%20Verde%2049%E2%80%B3.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-075",
+    "nombre": "Funda Zlip B164 para Escopeta Desarmada 93 cm",
+    "marca": "Zlip",
+    "descripcion": "Funda especializada para transportar una escopeta desarmada, confeccionada en nylon exterior y espuma acolchada. Incorpora compartimento interno separado para el cañón, correa de sujeción para la culata, bolsillo lateral para chokes y correa ajustable al hombro.",
+    "especificaciones": [
+      "Tipo: Funda escopeta desarmada",
+      "Modelo: B164",
+      "Dimensiones: 93 cm x 24,5 cm x 3,5 cm",
+      "Material: Nylon acolchado",
+      "Color: Verde oliva"
+    ],
+    "precio": 16000,
+    "moneda": "CLP",
+    "stock_fisico": 22,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Zlip%20B164%20Verde%20Oliva.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-076",
+    "nombre": "Funda Fobus 320C-ND",
+    "marca": "Fobus",
+    "descripcion": "Funda táctica para pistola fabricada en polímero inyectado en molde con sistema de retención pasiva de gatillo y tornillo de ajuste que mantiene el arma firme y segura.",
+    "especificaciones": [
+      "Tipo: Funda arma corta",
+      "Material: Polímero inyectado",
+      "Retención: Pasiva ajustable al guardamonte",
+      "Procedencia: Israel"
+    ],
+    "precio": 45000,
+    "moneda": "CLP",
+    "stock_fisico": 15,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Funda%20Fobus%20320C-ND.png",
+      "/img/productos/Funda%20Fobus%20320C-ND%202.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-077",
+    "nombre": "Funda Amomax para CZ P-07 / P-09",
+    "marca": "Amomax",
+    "descripcion": "Funda táctica rígida para mano derecha compatible con 4 plataformas de transporte diferentes: paleta estándar, clip para cinturón, sistema MOLLE y plataforma de pierna abatible.",
+    "especificaciones": [
+      "Tipo: Funda arma corta",
+      "Compatibilidad: CZ P-07 / P-09",
+      "Orientación: Diestro",
+      "Anclaje: Paleta, cinturón, MOLLE y muslera"
+    ],
+    "precio": 35000,
+    "moneda": "CLP",
+    "stock_fisico": 14,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Funda%20Amomax%20CZ%20P07%20P09.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-078",
+    "nombre": "Funda Fobus VPQ para CZ / Taurus",
+    "marca": "Fobus",
+    "descripcion": "Funda moldeada en polímero de alta resistencia con sistema de retención pasiva y tornillo de ajuste sobre el protector del gatillo para un porte seguro y desenfunde rápido.",
+    "especificaciones": [
+      "Tipo: Funda arma corta",
+      "Compatibilidad: Pistolas CZ y Taurus",
+      "Material: Polímero inyectado",
+      "Retención: Pasiva con tornillo de ajuste"
+    ],
+    "precio": 39000,
+    "moneda": "CLP",
+    "stock_fisico": 16,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Funda%20Fobus%20VPQ%20para%20Cz-Taurus.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-079",
+    "nombre": "Funda Fobus LK4 para Revólver Smith & Wesson / Taurus",
+    "marca": "Fobus",
+    "descripcion": "Funda de polímero inyectado con retención pasiva en el guardamonte, diseñada específicamente para revólveres Smith & Wesson armazón L y K de 4 pulgadas (modelos 66, 617, 686 y .44 Mag de 5 tiros) y Taurus 65.",
+    "especificaciones": [
+      "Tipo: Funda arma corta (revólver)",
+      "Compatibilidad: S&W L/K Frame 4\" y Taurus 65",
+      "Material: Polímero inyectado",
+      "Retención: Pasiva"
+    ],
+    "precio": 45000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Funda%20Fobus%20LK4%20Smith%20&%20Wesson-Tauro.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-080",
+    "nombre": "Sobaquera Cobra de Cuero con Portacargador",
+    "marca": "Cobra",
+    "descripcion": "Sobaquera artesanal cruzada fabricada íntegramente en cuero resistente para transporte cómodo de pistola, incluyendo compartimento portacargador integrado.",
+    "especificaciones": [
+      "Tipo: Sobaquera",
+      "Material: Cuero artesanal",
+      "Incluye: Portacargador integrado"
+    ],
+    "precio": 55000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Fundas",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Sobaquera%20Cobra%20de%20Cuero%20con%20Porta%20Cargador.png",
+      "/img/productos/Sobaquera%20Cobra%20de%20Cuero%20con%20Porta%20Cargador%202.jpg",
+      "/img/productos/Sobaquera%20Cobra%20de%20Cuero%20con%20Porta%20Cargador%203.jpg",
+      "/img/productos/Sobaquera%20Cobra%20de%20Cuero%20con%20Porta%20Cargador%204.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-061",
+    "nombre": "Vector Optics Continental X6 5-30x56 MBR FFP SCFF-41",
+    "marca": "Vector Optics",
+    "descripcion": "Mira telescópica de línea premium diseñada para tiro de precisión (PRS). Incorpora cristal alemán Schott HT con transmisión de luz del 90%, retícula iluminada VEC-MBR en primer plano focal, monotubo de 34 mm y sistema de torretas LRZ con clics audibles de 1/10 MIL.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 5-30x",
+      "Diámetro lente: 56 mm",
+      "Diámetro tubo: 34 mm",
+      "Plano focal: Primer plano (FFP)",
+      "Retículo: Vidrio grabado VEC-MBR iluminado",
+      "Elevación torreta: 26 MIL",
+      "Valor clic: 1/10 MIL",
+      "Peso: 810 g",
+      "Rellena con nitrógeno: Sí",
+      "Color: Negro",
+      "Procedencia: China"
+    ],
+    "precio": 1450000,
+    "moneda": "CLP",
+    "stock_fisico": 6,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Vector%20Optics%20Continental%20X6%205-30%C3%9756%20MBR%20FFP%20SCFF-41.png",
+      "/img/productos/Vector%20Optics%20Continental%20X6%205-30%C3%9756%20MBR%20FFP%20SCFF-41%202.png",
+      "/img/productos/Vector%20Optics%20Continental%20X6%205-30%C3%9756%20MBR%20FFP%20SCFF-41%203.png",
+      "/img/productos/Vector%20Optics%20Continental%20X6%205-30%C3%9756%20MBR%20FFP%20SCFF-41%204.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-062",
+    "nombre": "VictOptics S4 6-24x50 OPSL17",
+    "marca": "VictOptics",
+    "descripcion": "Mira telescópica versátil de alto rendimiento diseñada para disciplinas de precisión como benchrest, caza o tiro recreativo con rifles de percusión anular (.22 LR) y aire comprimido.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 6-24x",
+      "Diámetro lente: 50 mm",
+      "Plano focal: Primer plano",
+      "Color: Negro",
+      "Procedencia: China"
+    ],
+    "precio": 260000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Victoptics%20S4%206-24%C3%9750%20OPSL17.png",
+      "/img/productos/Victoptics%20S4%206-24%C3%9750%20OPSL17%202.png",
+      "/img/productos/Victoptics%20S4%206-24%C3%9750%20OPSL17%20%203.png",
+      "/img/productos/Victoptics%20S4%206-24%C3%9750%20OPSL17%204.png"
+    ]
+  },
+  {
+    "sku": "BUH-063",
+    "nombre": "Zlip 3-9x50 / 71052",
+    "marca": "Zlip",
+    "descripcion": "Mira telescópica con lentes revestidos antirreflejos que incrementan la transmisión de luz y el contraste. Cuenta con tubo de 25,4 mm sellado con nitrógeno, retículo Truplex 30/30 y acabado negro mate.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 3-9x",
+      "Diámetro lente: 50 mm",
+      "Diámetro tubo: 25,4 mm",
+      "Retículo: Truplex 30/30 (no iluminado)",
+      "Valor clic: 1/4 MOA",
+      "Peso: 360 g",
+      "Rellena con nitrógeno: Sí",
+      "Color: Negro",
+      "Procedencia: China"
+    ],
+    "precio": 55000,
+    "moneda": "CLP",
+    "stock_fisico": 18,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Zlip%203-9%C3%9750%2071052.png",
+      "/img/productos/Zlip%203-9%C3%9750%2071052%202.jpg",
+      "/img/productos/Zlip%203-9%C3%9750%2071052%203.jpg",
+      "/img/productos/Zlip%203-9%C3%9750%2071052%204.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-064",
+    "nombre": "Vector Optics Sentinel 4-16x44 SFP SCFF-56",
+    "marca": "Vector Optics",
+    "descripcion": "Mira telescópica diseñada para tiro de precisión desde banco con punto central de 0,35 MOA. Cuenta con tubo de 30 mm, rango de elevación de 70 MOA, lentes con revestimiento multicapa completo y retorno a cero sin esfuerzo.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 4-16x",
+      "Diámetro lente: 44 mm",
+      "Diámetro tubo: 30 mm",
+      "Plano focal: Segundo plano (SFP)",
+      "Elevación: 70 MOA",
+      "Valor clic: 1/4 MOA",
+      "Procedencia: China"
+    ],
+    "precio": 399900,
+    "moneda": "CLP",
+    "stock_fisico": 8,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Vector%20Optics%20Sentinel%204-16%C3%9744%20SFP%20SCFF-56.png",
+      "/img/productos/Vector%20Optics%20Sentinel%204-16%C3%9744%20SFP%20SCFF-56%202.jpg",
+      "/img/productos/Vector%20Optics%20Sentinel%204-16%C3%9744%20SFP%20SCFF-56%203.jpg",
+      "/img/productos/Vector%20Optics%20Sentinel%204-16%C3%9744%20SFP%20SCFF-56%204.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-065",
+    "nombre": "Sightron SIII Field Target 10-50x60 IR Mil",
+    "marca": "Sightron",
+    "descripcion": "Mira telescópica de competición con ajuste de paralaje lateral de 10 a 300 yardas y tecnología patentada ExacTrack. Incorpora tubo de una sola pieza de 30 mm, lentes multicapa Zact-7 Revcoat, retícula iluminada Mil-Hash en segundo plano focal y torretas tácticas de 0,05 MRAD.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Modelo: SIII Field Target",
+      "Zoom: 10-50x",
+      "Diámetro lente: 60 mm",
+      "Diámetro tubo: 30 mm",
+      "Plano focal: Segundo plano",
+      "Retículo: Mil-Hash iluminado",
+      "Recorrido: 14,5 MRAD",
+      "Valor clic: 0,05 MRAD"
+    ],
+    "precio": 2599000,
+    "moneda": "CLP",
+    "stock_fisico": 4,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Mira%20telesc%C3%B3pica%20Sightron%20SIII%20Field%20Target%2010-50X60%20IR%20Mil.png",
+      "/img/productos/Mira%20telesc%C3%B3pica%20SightronSIII%20Field%20Target10-50X60.png",
+      "/img/productos/Mira%20telesc%C3%B3pica%20Sightron%20SIII%20Field%20Target.png",
+      "/img/productos/Mira%20telesc%C3%B3pica%20SightronSIII%20Field%20Target10-50X60.png"
+    ]
+  },
+  {
+    "sku": "BUH-066",
+    "nombre": "Vector Optics Tauron 6-24x50 HD MOA FFP SCFF-82",
+    "marca": "Vector Optics",
+    "descripcion": "Mira telescópica con lente LaREE HD multicapa completo y retícula iluminada de 6 niveles en primer plano focal para disparos de media y larga distancia. Incorpora tubo de 34 mm con elevación de hasta 32 MIL, tope de cero e indicador de revolución.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 6-24x",
+      "Diámetro lente: 50 mm",
+      "Diámetro tubo: 34 mm",
+      "Plano focal: Primer plano (FFP)",
+      "Retículo: Iluminado (6 niveles)",
+      "Elevación: 32 MIL",
+      "Valor clic: 1/10 MIL",
+      "Procedencia: China"
+    ],
+    "precio": 629000,
+    "moneda": "CLP",
+    "stock_fisico": 7,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Vector%20Optics%20Tauron%206-24%C3%9750%20HD%20MOA%20FFP%20SCFF-82.png",
+      "/img/productos/Vector%20Optics%20Tauron%206-24%C3%9750%20HD%20MOA%20FFP%20SCFF-82%202.png",
+      "/img/productos/Vector%20Optics%20Tauron%206-24%C3%9750%20HD%20MOA%20FFP%20SCFF-82%203.png",
+      "/img/productos/Vector%20Optics%20Tauron%206-24%C3%9750%20HD%20MOA%20FFP%20SCFF-82%204.png"
+    ]
+  },
+  {
+    "sku": "BUH-067",
+    "nombre": "Vector Optics Forester 3-15x50 SFP SCOM-16",
+    "marca": "Vector Optics",
+    "descripcion": "Mira telescópica ideal para caza en montaña con distancia ocular de 100 mm y objetivo de 50 mm para máxima luminosidad. Cuenta con torretas con tapa protectora, función de parada a cero y retículo grabado VFD-2.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 3-15x",
+      "Diámetro lente: 50 mm",
+      "Diámetro tubo: 30 mm",
+      "Plano focal: Segundo plano (SFP)",
+      "Retículo: VFD-2 vidrio grabado",
+      "Color: Negro",
+      "Procedencia: China"
+    ],
+    "precio": 349900,
+    "moneda": "CLP",
+    "stock_fisico": 9,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Vector%20Optics%20Forester%203-15%C3%9750%20SPF%20SCOM-16.png",
+      "/img/productos/Vector%20Optics%20Forester%203-15%C3%9750%20SPF%20SCOM-16%202.jpg",
+      "/img/productos/Vector%20Optics%20Forester%203-15%C3%9750%20SPF%20SCOM-16%203.jpg",
+      "/img/productos/Vector%20Optics%20Forester%203-15%C3%9750%20SPF%20SCOM-16%204.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-068",
+    "nombre": "Konuspro 6-24x44 / 7259",
+    "marca": "Konus",
+    "descripcion": "Mira telescópica diseñada para caza en condiciones de baja luminosidad durante el alba y el ocaso, sometida a pruebas de resistencia al retroceso con retículo iluminado 30/30 y tubo sellado con nitrógeno.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 6-24x",
+      "Diámetro lente: 44 mm",
+      "Diámetro tubo: 25,4 mm",
+      "Plano focal: Segundo plano",
+      "Retículo: 30/30 iluminado",
+      "Valor clic: 1/4 MOA",
+      "Peso: 510 g",
+      "Rellena con nitrógeno: Sí",
+      "Color: Negro",
+      "Procedencia: Corea"
+    ],
+    "precio": 148000,
+    "moneda": "CLP",
+    "stock_fisico": 12,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Konuspro%206-24%C3%9744%207259.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-069",
+    "nombre": "Zlip 4x32 AO / 71013",
+    "marca": "Zlip",
+    "descripcion": "Mira telescópica de aumento fijo 4x con objetivo ajustable (AO) y lentes revestidos antirreflejos que mejoran el contraste y la claridad. Sellada con nitrógeno e incluye retículo Truplex 30/30 (no incluye montura).",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 4x fijo",
+      "Diámetro lente: 32 mm",
+      "Diámetro tubo: 25,4 mm",
+      "Retículo: Truplex 30/30 (no iluminado)",
+      "Valor clic: 1/4 MOA",
+      "Peso: 335 g",
+      "Rellena con nitrógeno: Sí",
+      "Color: Negro",
+      "Procedencia: China"
+    ],
+    "precio": 38000,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Zlip%204X32AO%2071013.jpg",
+      "/img/productos/Zlip%204X32AO%2071013%202.jpg",
+      "/img/productos/Zlip%204X32AO%2071013%203.jpg",
+      "/img/productos/Zlip%204X32AO%2071013%204.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-070",
+    "nombre": "Konuspro 4x32 / 7262",
+    "marca": "Konus",
+    "descripcion": "Mira telescópica compacta de aumento fijo 4x recomendada para tiro a corto y mediano alcance o blancos móviles. Impermeable, resistente a golpes y humedad, con retículo grabado 30/30 y anillas de montaje incluidas.",
+    "especificaciones": [
+      "Tipo: Mira telescópica",
+      "Zoom: 4x fijo",
+      "Diámetro lente: 32 mm",
+      "Diámetro tubo: 30 mm",
+      "Plano focal: Segundo plano",
+      "Retículo: 30/30 grabado (no iluminado)",
+      "Valor clic: 1/4 MOA",
+      "Peso: 360 g",
+      "Rellena con nitrógeno: Sí",
+      "Incluye: Anillas de montaje",
+      "Color: Negro",
+      "Procedencia: Corea"
+    ],
+    "precio": 80000,
+    "moneda": "CLP",
+    "stock_fisico": 15,
+    "stock_reservado": 0,
+    "categoria": "Miras",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Konuspro%204%C3%9732%207262.png",
+      "/img/productos/Konuspro%204%C3%9732%207262%203.jpg",
+      "/img/productos/Konuspro%204%C3%9732%207262%204.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-091",
+    "nombre": "Protector Auditivo Beretta CF-021",
+    "marca": "Beretta",
+    "descripcion": "Protector auditivo ergonómico especialmente desarrollado para cazadores y tiradores deportivos que buscan aislamiento eficaz y comodidad durante sesiones de tiro.",
+    "especificaciones": [
+      "Tipo: Protector auditivo",
+      "Modelo: CF-021",
+      "Colores disponibles: Azul, Negro, Verde"
+    ],
+    "precio": 69900,
+    "moneda": "CLP",
+    "stock_fisico": 15,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Protector%20Auditivo%20Beretta%20CF-021.jpg",
+      "/img/productos/Protector%20Auditivo%20Beretta%20CF-021%202.jpg",
+      "/img/productos/Protector%20Auditivo%20Beretta%20CF-021%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-092",
+    "nombre": "Protector Auditivo con Válvula Shooter's Aid",
+    "marca": "Shooter's Aid",
+    "descripcion": "Protectores auditivos con válvulas acústicas diseñados para brindar protección eficaz contra detonaciones sin aislar completamente del entorno durante entrenamientos prolongados.",
+    "especificaciones": [
+      "Tipo: Protector auditivo con válvula",
+      "Uso: Campo de tiro y entrenamiento"
+    ],
+    "precio": 19900,
+    "moneda": "CLP",
+    "stock_fisico": 25,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Protector%20Auditivo%20con%20V%C3%A1lvula.png",
+      "/img/productos/Protector%20Auditivo%20con%20V%C3%A1lvula%202.png",
+      "/img/productos/Protector%20Auditivo%20con%20V%C3%A1lvula%203.png",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-093",
+    "nombre": "Tapones para Oídos Allen con Estuche (2 Unidades)",
+    "marca": "Allen",
+    "descripcion": "Tapones reutilizables fabricados en polímero suave de alto confort para uso prolongado en polígono. Incluye tubo rígido de transporte para mantenerlos protegidos y limpios.",
+    "especificaciones": [
+      "Tipo: Tapones auditivos",
+      "Material: Polímero suave",
+      "Color: Naranjo",
+      "Incluye: 2 tapones y tubo de transporte"
+    ],
+    "precio": 4500,
+    "moneda": "CLP",
+    "stock_fisico": 50,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/ALLEN_2294_.jpg",
+      "/img/productos/ALLEN_2294_.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-094",
+    "nombre": "Protector Auditivo Electrónico Walker's Razor Slim Rosado",
+    "marca": "Walker's",
+    "descripcion": "Orejeras electrónicas ultracompactas de perfil bajo equipadas con dos micrófonos omnidireccionales de alta ganancia, altavoces HD y compresión activada por sonido con tiempo de reacción de 0,002 segundos.",
+    "especificaciones": [
+      "Tipo: Protector auditivo electrónico",
+      "Código: GWP-RSEM-PNK",
+      "Tiempo de reacción: 0,002 s",
+      "Color: Rosado"
+    ],
+    "precio": 189900,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/PINK.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-095",
+    "nombre": "Chaleco Anticortes Cuñi Negro Talla Única",
+    "marca": "Cuñi",
+    "descripcion": "Chaleco de protección anticortes confeccionado en material de alta resistencia, ajustable y cómodo para uso operativo y seguridad personal.",
+    "especificaciones": [
+      "Tipo: Chaleco anticortes",
+      "Talla: Única",
+      "Color: Negro"
+    ],
+    "precio": 49990,
+    "moneda": "CLP",
+    "stock_fisico": 14,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Chaleco%20Anti%20Cortes%20Cu%C3%B1i.jpg",
+      "/img/productos/Chaleco%20Anti%20Cortes%20Cu%C3%B1i%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-096",
+    "nombre": "Chaleco Antibalas Bullet Protec Nivel III-A VGLNT1",
+    "marca": "Bullet Protec",
+    "descripcion": "Chaleco balístico con funda exterior Denier 600 con sistema MOLLE corte láser, paneles balísticos UHMWPE certificados bajo norma NIJ 0101.04 Nivel III-A, ajustes en hombros y cintura, hebillas de suelta rápida y asa de evacuación.",
+    "especificaciones": [
+      "Tipo: Chaleco antibalas",
+      "Nivel balístico: III-A (NIJ 0101.04)",
+      "Material funda: Denier 600 MOLLE",
+      "Panel: UHMWPE",
+      "Peso: 3,3 kg aprox.",
+      "Talla: L",
+      "Color: Negro",
+      "Procedencia: Chile"
+    ],
+    "precio": 680000,
+    "moneda": "CLP",
+    "stock_fisico": 6,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Chaleco%20Antibalas%20Bullet%20Protec%20Nivel%20III%20A.jpg",
+      "/img/productos/Chaleco%20Antibalas%20Bullet%20Protec%20Nivel%20III%20A%20%202.jpg",
+      "/img/productos/Chaleco%20Antibalas%20Bullet%20Protec%20Nivel%20III%20A%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-097",
+    "nombre": "Gas Pimienta Sabre Red MK-4 Crossfire 90 ml",
+    "marca": "Sabre",
+    "descripcion": "Espray de pimienta de defensa personal con tecnología Crossfire que permite accionarlo desde cualquier ángulo y posición, equipado con empuñadura ergonómica para dedos y tapa de seguridad Flip-Top.",
+    "especificaciones": [
+      "Tipo: Gas pimienta",
+      "Capacidad: 90 ml",
+      "Tecnología: Crossfire 360°",
+      "Mecanismo: Flip-Top",
+      "Rendimiento: 90 disparos aprox.",
+      "Procedencia: Estados Unidos"
+    ],
+    "precio": 36000,
+    "moneda": "CLP",
+    "stock_fisico": 30,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Gas%20Pimienta%20Sabre%20Red%20MK4%20Crossfire%2090%20ml.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-098",
+    "nombre": "Caja Fuerte Digital Gili FG-CC090",
+    "marca": "Gili",
+    "descripcion": "Caja fuerte compacta de seguridad con teclado numérico programable de hasta 8 dígitos, alarma por intentos fallidos, indicador de batería baja, alfombra interior protectora, llaves de apertura manual y kit de anclaje.",
+    "especificaciones": [
+      "Tipo: Caja fuerte digital",
+      "Dimensiones: 230 mm x 170 mm x 170 mm",
+      "Peso: 3 kg",
+      "Incluye: Llaves de respaldo y kit de instalación"
+    ],
+    "precio": 39900,
+    "moneda": "CLP",
+    "stock_fisico": 12,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Caja%20Fuerte%20Gili%20FG%20CC090.png",
+      "/img/productos/Caja%20Fuerte%20Gili%20FG%20CC090%202.jpg",
+      "/img/productos/Caja%20Fuerte%20Gili%20FG%20CC090%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-099",
+    "nombre": "Armero Caja Fuerte Gili CC098 para Armas Largas",
+    "marca": "Gili",
+    "descripcion": "Armero metálico de seguridad diseñado para el resguardo ordenado y protegido de armas largas en el hogar o recinto autorizado.",
+    "especificaciones": [
+      "Tipo: Armero / Caja fuerte armas largas",
+      "Dimensiones: 1.300 mm x 350 mm x 250 mm",
+      "Procedencia: China"
+    ],
+    "precio": 368000,
+    "moneda": "CLP",
+    "stock_fisico": 5,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Caja%20Fuerte%20Gili%20CC098.png",
+      "/img/productos/Caja%20Fuerte%20Gili%20CC098%202.jpg",
+      "/img/productos/Caja%20Fuerte%20Gili%20CC098%203.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-100",
+    "nombre": "Lentes Balísticos Edge Falcon Polarizado TSFG716",
+    "marca": "Edge",
+    "descripcion": "Gafas balísticas tácticas fabricadas en policarbonato de alto impacto con lentes oscuros polarizados de grado militar para máxima protección ocular y claridad visual.",
+    "especificaciones": [
+      "Tipo: Lentes balísticos",
+      "Modelo: Falcon TSFG716",
+      "Material: Policarbonato de alto impacto",
+      "Lente: Negro polarizado"
+    ],
+    "precio": 46000,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Seguridad",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/LENTE%20FALCON.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-081",
+    "nombre": "Mochila Doite Annapurna 60 Lts / 06696",
+    "marca": "Doite",
+    "descripcion": "Mochila de trekking y expedición con capacidad de 60 litros diseñada con ergonomía femenina, correas de hombro más estrechas y espaldar más corto para un ajuste cómodo y estable.",
+    "especificaciones": [
+      "Tipo: Mochila",
+      "Capacidad: 60 litros",
+      "Modelo: 06696",
+      "Diseño: Ergonómico"
+    ],
+    "precio": 92000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Mochila%20Annapurna%20Doite%2060lts%2006696%201.jpg",
+      "/img/productos/Mochila%20Annapurna%20Doite%2060lts%2006696%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-082",
+    "nombre": "Mochila Doite Tarpan 38 Lts / 06686",
+    "marca": "Doite",
+    "descripcion": "Mochila técnica ligera de 38 litros diseñada para salidas de corta duración y ascensiones. Cuenta con espaldar de alta ventilación, varilla estabilizadora de fibra de vidrio, correas compresoras, bolsillo frontal de malla y compartimento interior para bolsa de hidratación.",
+    "especificaciones": [
+      "Tipo: Mochila técnica",
+      "Capacidad: 38 litros",
+      "Modelo: 06686",
+      "Estructura: Varilla de fibra de vidrio",
+      "Compatible: Bolsa de hidratación"
+    ],
+    "precio": 55000,
+    "moneda": "CLP",
+    "stock_fisico": 14,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Mochila-Doite-Tarpan-38-litros.jpg",
+      "/img/productos/01-Mochila-Doite-Tarpan-38-litros.jpg",
+      "/img/productos/02-Mochila-Doite-Tarpan-38-litros.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-083",
+    "nombre": "Cinturón Allen Porta Cartuchos Cal. 12 Max-5 (25 Tiros) / 2525",
+    "marca": "Allen",
+    "descripcion": "Cinturón porta cartuchos de escopeta calibre 12 confeccionado en tela de neopreno de alta durabilidad con capacidad para 25 cartuchos de hasta 3,5 pulgadas. Incorpora hebillas dobles de liberación lateral y banda ajustable hasta 58 pulgadas.",
+    "especificaciones": [
+      "Tipo: Cinturón porta cartuchos",
+      "Calibre: .12",
+      "Capacidad: 25 cartuchos",
+      "Material: Neopreno",
+      "Ajuste: Hasta 58\"",
+      "Código: 2525"
+    ],
+    "precio": 28000,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/CINTURON%20ALLEN%20PORTA%20CARTUCHOS.png",
+      "/img/productos/CINTURON%20ALLEN%20PORTA%20CARTUCHOS%202.jpeg",
+      "/img/productos/CINTURON%20ALLEN%20PORTA%20CARTUCHOS%203.jpeg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-084",
+    "nombre": "Balaclava Spika Polar Camuflado",
+    "marca": "Spika",
+    "descripcion": "Balaclava térmica de polar con patrón camuflado diseñada para ofrecer protección contra el frío y ocultamiento en terreno, con múltiples opciones de configuración de uso.",
+    "especificaciones": [
+      "Tipo: Balaclava",
+      "Material: Polar térmico",
+      "Color: Camuflado"
+    ],
+    "precio": 26000,
+    "moneda": "CLP",
+    "stock_fisico": 25,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Balaclava%20Spika%20camuflada%20Polar.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-085",
+    "nombre": "Guantes Térmicos Doite Patrol Talla L",
+    "marca": "Doite",
+    "descripcion": "Guantes térmicos cómodos y resistentes diseñados para conservar el calor de las manos en invierno y condiciones de bajas temperaturas extremas.",
+    "especificaciones": [
+      "Tipo: Guantes térmicos",
+      "Talla: L",
+      "Uso: Clima frío extremo"
+    ],
+    "precio": 19990,
+    "moneda": "CLP",
+    "stock_fisico": 18,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/002-Guantes-Doite-Patrol-L.jpg",
+      "/img/productos/01-Guantes-Doite-Patrol-L.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-086",
+    "nombre": "Guantes Spika Sin Dedos Camuflado",
+    "marca": "Spika",
+    "descripcion": "Guantes tácticos y de caza sin dedos que equilibran protección y destreza manual para manipular armas de fuego, ópticas o pantallas táctiles con total precisión. Incorporan palma antideslizante de silicona y ajuste con velcro.",
+    "especificaciones": [
+      "Tipo: Guantes sin dedos",
+      "Palma: Silicona antideslizante",
+      "Ajuste: Velcro",
+      "Color: Camuflado"
+    ],
+    "precio": 32900,
+    "moneda": "CLP",
+    "stock_fisico": 16,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/GUANTE-SIN-DEDO.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-087",
+    "nombre": "Gorro Térmico Doite Brion TEC Talla M",
+    "marca": "Doite",
+    "descripcion": "Gorro térmico de primera capa con control de humedad diseñado para mantener la cabeza abrigada y seca durante jornadas prolongadas al aire libre.",
+    "especificaciones": [
+      "Tipo: Gorro térmico",
+      "Modelo: Brion TEC",
+      "Talla: M"
+    ],
+    "precio": 19990,
+    "moneda": "CLP",
+    "stock_fisico": 22,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/01-Gorro-Doite-Brion-TEC.jpg",
+      "/img/productos/01-Gorro-Brion-TEC.png",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-088",
+    "nombre": "Gorro Jockey Winchester Negro Borde Blanco",
+    "marca": "Winchester",
+    "descripcion": "Gorro tipo jockey en color negro con visera de borde blanco y el clásico emblema Horse and Rider de Winchester bordado al frente.",
+    "especificaciones": [
+      "Tipo: Gorro jockey",
+      "Color: Negro con borde blanco",
+      "Detalle: Logo bordado frontal"
+    ],
+    "precio": 29900,
+    "moneda": "CLP",
+    "stock_fisico": 20,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Gorro-Jockey-Winchester-con-costuras-blanca.jpg",
+      "/img/productos/01-Gorro-Jockey-Winchester-con-costuras-blanca.jpg",
+      "/img/productos/02-Gorro-Jockey-Winchester-con-costuras-blanca.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-089",
+    "nombre": "Chaleco de Tiro Browning Mod. Antracita Talla L",
+    "marca": "Browning",
+    "descripcion": "Chaleco de tiro ambidiestro de corte ajustado con espalda de malla respirable, doble bolsillo plastrón con extensión para cartuchos, cintura ajustable con broche de presión y cierre frontal de doble sentido.",
+    "especificaciones": [
+      "Tipo: Chaleco de tiro",
+      "Modelo: Antracita",
+      "Talla: L",
+      "Diseño: Ambidiestro con espalda de malla"
+    ],
+    "precio": 110000,
+    "moneda": "CLP",
+    "stock_fisico": 8,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/chaleco%20DE%20TIRO%20BROWNING%20MOD.%20ANTRACITA.jpg",
+      "/img/productos/chaleco%20DE%20TIRO%20BROWNING%20MOD.%20ANTRACITA%202.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  },
+  {
+    "sku": "BUH-090",
+    "nombre": "Chaleco Táctico Rapdom Mod. T201 Negro Talla M",
+    "marca": "Rapdom",
+    "descripcion": "Chaleco táctico modular recubierto con correas resistentes compatibles con sistema MOLLE que permiten acoplar cargadores, bolsas y accesorios según las necesidades operativas.",
+    "especificaciones": [
+      "Tipo: Chaleco táctico",
+      "Modelo: T201",
+      "Sistema: Modular MOLLE",
+      "Talla: M",
+      "Color: Negro"
+    ],
+    "precio": 89000,
+    "moneda": "CLP",
+    "stock_fisico": 10,
+    "stock_reservado": 0,
+    "categoria": "Equipamiento",
+    "activo": true,
+    "imagenes": [
+      "/img/productos/Chaleco%20T%C3%A1ctico%20Rapdom%20Mod.%20T201.jpg",
+      "/img/productos/Chaleco%20T%C3%A1ctico%20Rapdom%20Mod.%20T201%201.jpg",
+      "/img/productos/Fondovacioderelleno.jpg",
+      "/img/productos/Fondovacioderelleno.jpg"
+    ]
+  }
+]

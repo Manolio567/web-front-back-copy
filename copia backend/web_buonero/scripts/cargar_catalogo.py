@@ -2,7 +2,7 @@
 """Genera el catálogo de MongoDB desde un CSV usando pandas.
 
 El CSV debe tener las columnas:
-    nombre, descripcion, precio, stock_fisico, moneda, stock_reservado, activo
+    nombre, categoria, descripcion, precio, stock_fisico, moneda, stock_reservado, activo
 
 Las imágenes se buscan en la carpeta ``Foto catalogo``. El nombre del archivo
 debe empezar con el nombre del arma y terminar en un número:
@@ -46,6 +46,7 @@ BASE_DIR = Path(__file__).resolve().parent
 ORIGEN = "cargar_catalogo.py"
 COLUMNAS = [
     "nombre",
+    "categoria",
     "descripcion",
     "precio",
     "stock_fisico",
@@ -145,6 +146,7 @@ def leer_filas(csv_path: Path) -> list[dict]:
         try:
             filas.append({
                 "nombre": nombre,
+                "categoria": str(fila["categoria"]).strip(),
                 "descripcion": str(fila["descripcion"]).strip(),
                 "precio": a_entero(fila["precio"], "precio"),
                 "stock_fisico": a_entero(fila["stock_fisico"], "stock_fisico"),

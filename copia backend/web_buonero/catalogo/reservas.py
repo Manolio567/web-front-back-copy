@@ -59,3 +59,23 @@ def finalizar(order_id, confirmar=True):
                                    'lineas': doc['snapshot']}, session=session)
         return {**doc, 'estado': estado}
     return transaccion(run)
+
+
+def descartar(order_id):
+    """Libera una reserva pendiente y borra el rastro de la orden en Mongo."""
+    db = database()
+    def run(session):
+        doc = db.reservas.find_one({'_id': order_id}, session=session)
+        if doc and doc.get('estado') == 'RESERVADA':
+            for line in doc['snapshot']:
+                qty = line['cantidad']
+                resultado = db.productos.update_one(
+                    {'_id': line['producto_id'], 'stock_reservado': {'$gte': qty}},
+                    {'$inc': {'stock_reservado': -qty}},
+                    session=session,
+                )
+                if resultado.modified_count != 1:
+                    raise NoDisponible('No se pudo liberar la reserva; la orden no se eliminó.')
+        db.reservas.delete_one({'_id': order_id}, session=session)
+        db.movimientos.delete_one({'_id': order_id}, session=session)
+    return transaccion(run)

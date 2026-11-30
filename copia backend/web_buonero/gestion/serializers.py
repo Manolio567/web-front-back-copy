@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Pagina, ConfiguracionSitio
+from .models import Pagina, ConfiguracionSitio, MensajeContacto
 
 
 class PaginaSerializer(serializers.ModelSerializer):
@@ -28,3 +28,15 @@ class ConfiguracionSerializer(serializers.ModelSerializer):
     class Meta:
         model = ConfiguracionSitio
         fields = ['tema']
+
+# nuevo
+class MensajeContactoSerializer(serializers.ModelSerializer):
+    nombre = serializers.CharField(min_length=2, max_length=100)
+    correo = serializers.EmailField()
+    asunto = serializers.CharField(max_length=150, required=False, allow_blank=True)
+    mensaje = serializers.CharField(min_length=10, max_length=2000)
+
+    class Meta:
+        model = MensajeContacto
+        fields = ['id', 'nombre', 'correo', 'asunto', 'mensaje', 'creado_en']
+        read_only_fields = ['id', 'creado_en']

@@ -28,5 +28,16 @@ def producto(product_id, public=True):
 
 
 def representar(doc):
+    stock_disponible = doc['stock_fisico'] - doc['stock_reservado']
+    activo = doc.get('activo', True)
+    if not activo:
+        estado='Descontinuado'
+    elif stock_disponible > 0:
+        estado='Disponible'
+    else:
+        estado='Agotado'
     return {'id': doc['_id'], **{k: v for k, v in doc.items() if k != '_id'},
-            'disponible': doc['stock_fisico'] - doc['stock_reservado']}
+            'disponible': stock_disponible,
+            'Estado': estado
+    }
+

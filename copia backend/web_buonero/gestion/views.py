@@ -4,9 +4,8 @@ from .models import Pagina
 from .permissions import AdministradorActivo
 from .serializers import PaginaSerializer
 from rest_framework.generics import RetrieveUpdateAPIView
-from .models import ConfiguracionSitio
-from .serializers import ConfiguracionSerializer
-
+from .models import ConfiguracionSitio, MensajeContacto
+from .serializers import ConfiguracionSerializer, MensajeContactoSerializer
 
 class PaginaViewSet(mixins.ListModelMixin, mixins.RetrieveModelMixin,
                     mixins.UpdateModelMixin, viewsets.GenericViewSet):
@@ -26,3 +25,12 @@ class ConfiguracionView(RetrieveUpdateAPIView):
 
     def get_object(self):
         return ConfiguracionSitio.objects.get(pk=1)
+
+#nuevo
+class MensajeContactoViewSet(mixins.CreateModelMixin, mixins.ListModelMixin,
+                             mixins.RetrieveModelMixin, viewsets.GenericViewSet):
+    queryset = MensajeContacto.objects.all()
+    serializer_class = MensajeContactoSerializer
+
+    def get_permissions(self):
+        return [AllowAny() if self.action == 'create' else AdministradorActivo()]

@@ -4,7 +4,7 @@ from django.core.mail import send_mail
 from django.db import transaction
 from django.utils import timezone
 from pymongo.errors import PyMongoError
-from catalogo.reservas import reservar, finalizar
+from catalogo.reservas import reservar, finalizar, descartar
 from catalogo.store import NoDisponible
 from .models import Orden, Carrito
 
@@ -78,3 +78,137 @@ def notificar(order_id):
                            timezone.now().isoformat(), orden.usuario_id, orden.id)
         orden.save(update_fields=['notificacion', 'intentos_notificacion'])
     return orden
+
+
+# --- Webpay Plus -----------------------------------------------------------
+
+def preparar_pago(orden):
+    """Reserva el inventario y fija el monto; NO descuenta stock ni notifica.
+
+    La reserva se crea antes de cobrar para que el snapshot (y por lo tanto el
+    total cobrado) no pueda cambiar mientras el cliente está en Transbank.
+    """
+    doc = reservar(str(orden.id), orden.solicitud, orden.vence)
+    if doc is None:
+        orden.estado = 'VENCIDA'
+        orden.pago_estado = 'VENCIDA'
+        orden.save(update_fields=['estado', 'pago_estado'])
+        return orden
+    orden.snapshot = doc['snapshot']
+    orden.total = sum(linea['subtotal'] for linea in doc['snapshot'])
+    orden.estado = 'PAGO_PENDIENTE'
+    orden.pago_estado = 'PENDIENTE'
+    orden.save(update_fields=['snapshot', 'total', 'estado', 'pago_estado'])
+    return orden
+
+
+def detalle_pago(respuesta):
+    """Guarda solo campos no sensibles del resultado de Transbank."""
+    campos = (
+        'buy_order', 'session_id', 'amount', 'status', 'response_code',
+        'authorization_code', 'payment_type_code', 'transaction_date',
+        'accounting_date', 'installments_number', 'balance',
+    )
+    return {campo: respuesta[campo] for campo in campos if campo in respuesta}
+
+
+def aplicar_respuesta(orden, respuesta):
+    """Aplica el resultado de commit/status de Transbank a la orden.
+
+    Solo confirma (finalizar + correo) cuando hay AUTHORIZED y el monto
+    coincide con el total de la orden. En caso contrario libera la reserva.
+    """
+    estado_tx = str(respuesta.get('status', '')).upper()
+    with transaction.atomic():
+        actual = Orden.objects.select_for_update().get(pk=orden.pk)
+        if actual.estado == 'CONFIRMADA' and actual.pago_estado == 'AUTORIZADA':
+            return actual
+        if estado_tx in ('INITIALIZED', 'PENDING'):
+            actual.pago_detalle = detalle_pago(respuesta)
+            actual.save(update_fields=['pago_detalle'])
+            return actual
+        aprobado = (
+            estado_tx == 'AUTHORIZED'
+            and str(respuesta.get('response_code')) == '0'
+        )
+        try:
+            monto_ok = (
+                respuesta.get('amount') is not None
+                and abs(float(respuesta['amount']) - float(actual.total)) < 0.01
+            )
+        except (TypeError, ValueError):
+            monto_ok = False
+        if aprobado and monto_ok:
+            actual.pago_estado = 'AUTORIZADA'
+        elif not aprobado:
+            actual.pago_estado = 'RECHAZADA'
+        else:
+            actual.pago_estado = 'REVISION_REQUERIDA'
+        actual.pago_detalle = detalle_pago(respuesta)
+        actual.save(update_fields=['pago_estado', 'pago_detalle'])
+
+    if actual.pago_estado == 'AUTORIZADA':
+        doc = finalizar(str(actual.id), confirmar=True)
+        if not doc or doc.get('estado') != 'CONFIRMADA':
+            raise NoDisponible('La reserva no se pudo confirmar; requiere revisión.')
+        with transaction.atomic():
+            actual = Orden.objects.select_for_update().get(pk=actual.pk)
+            actual.estado = 'CONFIRMADA'
+            actual.save(update_fields=['estado'])
+        consumir_carrito(actual)
+        notificar(actual.pk)
+        return actual
+
+    try:
+        descartar(str(actual.id))
+    except (NoDisponible, PyMongoError):
+        with transaction.atomic():
+            actual.estado = 'REVISION_REQUERIDA'
+            actual.pago_estado = 'REVISION_REQUERIDA'
+            actual.save(update_fields=['estado', 'pago_estado'])
+    else:
+        with transaction.atomic():
+            actual.estado = 'RECHAZADA'
+            actual.save(update_fields=['estado'])
+    return actual
+
+
+def anular_pago(orden, pago_estado='ANULADA', estado_final='CANCELADA'):
+    """Cancela o vence el pago y libera la reserva sin cobro."""
+    with transaction.atomic():
+        actual = Orden.objects.select_for_update().get(pk=orden.pk)
+        if actual.estado == 'CONFIRMADA':
+            return actual
+        actual.pago_estado = pago_estado
+        actual.save(update_fields=['pago_estado'])
+    try:
+        descartar(str(actual.id))
+    except (NoDisponible, PyMongoError):
+        return marcar_revision(actual)
+    with transaction.atomic():
+        actual.estado = estado_final
+        actual.save(update_fields=['estado'])
+    return actual
+
+
+def marcar_revision(orden):
+    with transaction.atomic():
+        actual = Orden.objects.select_for_update().get(pk=orden.pk)
+        actual.estado = 'REVISION_REQUERIDA'
+        actual.pago_estado = 'REVISION_REQUERIDA'
+        actual.save(update_fields=['estado', 'pago_estado'])
+    return actual
+
+
+def reembolsar(orden):
+    """Intenta devolver un cobro ya autorizado que no se pudo concretar."""
+    if not orden.pago_token or not orden.total:
+        return False
+    try:
+        from .transbank import transaccion
+        transaccion().refund(orden.pago_token, float(orden.total))
+        return True
+    except Exception:
+        logger.warning('reembolso fallido fecha=%s correlacion=%s',
+                       timezone.now().isoformat(), orden.id)
+        return False
