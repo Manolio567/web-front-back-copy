@@ -6,6 +6,8 @@
 .buho-panel textarea { min-height: 160px; resize: vertical; }
 .buho-primary { display: inline-block; padding: 12px 20px; border-radius: 6px; background: var(--accent, #7130a8); color: #fff; text-align: center; font-weight: 700; }
 .buho-primary:disabled { opacity: .6; cursor: wait; }
+.pago-button { box-shadow: 0 0 0 2px var(--accent, #7130a8); }
+.pago-aviso { margin: 16px 0; padding: 12px 16px; border-left: 4px solid var(--accent, #7130a8); background: var(--white); }
 .buho-error { color: var(--danger, #b42318); font-size: .9rem; }
 .buho-banner { padding: 64px max(24px, calc((100% - 1080px)/2)); background: #17131e center/cover; color: #fff; }
 .buho-banner h1 { font-size: clamp(2rem, 5vw, 3.4rem); }

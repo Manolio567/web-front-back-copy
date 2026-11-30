@@ -8,28 +8,54 @@ import Admin from './views/Admin'
 import LoginModal from './components/LoginModal'
 import Checkout, { ResumenOrden, Historial } from './views/Checkout'
 import PaginaPublica from './views/Contenidos'
+import Inicio from './views/Inicio'
 import { CargarTema } from './components/Tema'
-import { cerrarSesion, obtenerPerfil } from './services/api'
+import { cerrarSesion, obtenerPerfil, solicitar } from './services/api'
+import { contarUnidadesCarrito } from './services/carrito'
+import Contacto from './views/Contacto'
 
 export default function App() {
   const [view, updateView] = useState(() => window.location.hash.slice(1) || 'inicio')
   const setView = next => { window.location.hash = next; updateView(next) }
+  const abrirCatalogo = categoriaNueva => {
+    setCategoria(categoriaNueva)
+    setBusqueda('')
+    setView('catalogo')
+  }
+  const [categoria, setCategoria] = useState('')
+  const [busqueda, setBusqueda] = useState('')
   const [user, setUser] = useState(null)
   const [productId, setProductId] = useState(() => sessionStorage.getItem('producto_seleccionado'))
   const [showLogin, setShowLogin] = useState(false)
-  const [orderId, setOrderId] = useState(() => sessionStorage.getItem('orden_seleccionada'))
-  const mostrarOrden = id => { sessionStorage.setItem('orden_seleccionada', id); setOrderId(id); setView('resumen') }
+  const [cartCount, setCartCount] = useState(0)
+  const [sessionChecked, setSessionChecked] = useState(false)
+  const [orderId, setOrderId] = useState(() => sessionStorage.getItem('orden_seleccionada')
+    || new URLSearchParams(window.location.search).get('orden'))
+  const mostrarOrden = id => {
+    sessionStorage.setItem('orden_seleccionada', id)
+    setOrderId(id)
+    setView('resumen')
+    solicitar('/carrito/').then(sincronizarCarrito).catch(() => {})
+  }
+  const sincronizarCarrito = data => setCartCount(contarUnidadesCarrito(data))
   useEffect(() => {
     const cambiar = () => updateView(window.location.hash.slice(1) || 'inicio')
     window.addEventListener('hashchange', cambiar)
     return () => window.removeEventListener('hashchange', cambiar)
   }, [])
+
+  useEffect(() => {
+    if (!sessionChecked || user?.is_staff) return undefined
+    let active = true
+    solicitar('/carrito/')
+      .then(data => { if (active) sincronizarCarrito(data) })
+      .catch(() => {})
+    return () => { active = false }
+  }, [sessionChecked, user])
   useEffect(() => {
     document.title = `${view} · Armería El Buhonero`
     document.getElementById('contenido-principal')?.focus()
   }, [view])
-  const [sessionChecked, setSessionChecked] = useState(false)
-
   useEffect(() => {
     let active = true
     const token = localStorage.getItem('token')
@@ -77,7 +103,7 @@ export default function App() {
     return <>{sessionError && <p role="alert">{sessionError}</p>}<Admin user={user} onExit={handleLogout} /></>
   }
 
-  // Defensa adicional: aunque otra parte de React solicite esta vista, un cliente no entra.
+  // Cliente no entra al panel de administración.
   if (view === 'admin') {
     return (
       <main className="access-denied">
@@ -99,22 +125,30 @@ export default function App() {
         setView={setView}
         view={view}
         user={user}
+        categoria={categoria}
+        onCategoria={setCategoria}
+        onOpenCatalogo={abrirCatalogo}
+        busqueda={busqueda}
+        onBusqueda={setBusqueda}
         onAuthenticated={handleAuthenticated}
         onLogout={handleLogout}
+        cartCount={cartCount}
       />
       <main className="page-container" id="contenido-principal" tabIndex="-1">
         {sessionError && <p role="alert">{sessionError}</p>}
-        {['catalogo', 'carrito'].includes(view) && <Catalogo setView={setView} onSelect={id => { sessionStorage.setItem('producto_seleccionado', id); setProductId(id); setView('producto') }} />}
-        {view === 'carrito' && <Carrito setView={setView} user={user} onLogin={() => setShowLogin(true)} />}
-        {view === 'producto' && <Producto key={productId} productId={productId} setView={setView} />}
+        {['catalogo', 'carrito'].includes(view) && <Catalogo setView={setView} categoria={categoria} onCategoria={setCategoria} busqueda={busqueda} onBusqueda={setBusqueda} onCartChange={sincronizarCarrito} onSelect={id => { sessionStorage.setItem('producto_seleccionado', id); setProductId(id); setView('producto') }} />}
+        {view === 'carrito' && <Carrito setView={setView} user={user} onLogin={() => setShowLogin(true)} onCartChange={sincronizarCarrito} />}
+        {view === 'producto' && <Producto key={productId} productId={productId} setView={setView} onCartChange={sincronizarCarrito} />}
         {view === 'checkout' && <Checkout user={user} setView={setView} onLogin={() => setShowLogin(true)} onOrden={mostrarOrden} />}
         {view === 'resumen' && <ResumenOrden orderId={orderId} setView={setView} />}
         {view === 'historial' && <Historial onOrden={mostrarOrden} />}
-        {['inicio', 'contacto', 'nosotros'].includes(view) && <PaginaPublica key={view} slug={view} />}
+        {view === 'inicio' && <Inicio setView={setView} onCategoria={setCategoria} onSelect={id => { sessionStorage.setItem('producto_seleccionado', id); setProductId(id); setView('producto') }} />}
+        {view === 'nosotros' && <PaginaPublica key={view} slug={view} />}
+        {view === 'contacto' && <Contacto />}
         {!['inicio', 'contacto', 'nosotros', 'catalogo', 'carrito', 'producto', 'checkout', 'resumen', 'historial'].includes(view) && <section className="buho-panel"><h1>Página no encontrada</h1><button onClick={() => setView('inicio')}>Volver al inicio</button></section>}
       </main>
       {showLogin && <LoginModal onClose={() => setShowLogin(false)} onAuthenticated={handleAuthenticated} />}
-      <Footer setView={setView} />
+      <Footer setView={setView} onCategoria={setCategoria} onBusqueda={setBusqueda} />
     </div>
   )
 }

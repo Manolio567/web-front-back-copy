@@ -204,7 +204,7 @@ export default function LoginModal({ onClose, onAuthenticated }) {
 
               <button
                 type="button"
-                className="login-submit"
+                className="login-submit login-register-submit"
                 disabled={cargando}
                 style={{ backgroundColor: '#146c39', color: 'white', marginTop: '10px' }}
                 onClick={handleCrearCuenta}

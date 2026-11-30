@@ -389,7 +389,7 @@
 
 .admin-dashboard-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr);
+  grid-template-columns: 1fr;
   gap: 18px;
 }
 
@@ -1236,5 +1236,33 @@
 .admin-primary-btn:focus-visible,
 .table-action:focus-visible {
   outline: 2px solid #e879f9;
+  outline-offset: 2px;
+}
+
+.order-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background: #dc2626;
+  cursor: pointer;
+}
+
+.order-delete:hover {
+  background: #b91c1c;
+}
+
+.order-delete:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.order-delete:focus-visible {
+  outline: 2px solid #fca5a5;
   outline-offset: 2px;
 }

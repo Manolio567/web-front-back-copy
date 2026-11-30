@@ -150,8 +150,7 @@ ul, ol {
 
 .navbar-search input {
   width: 100%;
-  padding: 10px 14px;
-  padding-left: 36px;
+  padding: 10px 36px 10px 14px;
   border: 1px solid var(--border);
   background: var(--white);
   font-size: 1rem;
@@ -167,7 +166,7 @@ ul, ol {
 .navbar-search::before {
   content: '🔍';
   position: absolute;
-  left: 12px;
+  right: 12px;
   top: 50%;
   transform: translateY(-50%);
   font-size: 1.1rem;
@@ -227,6 +226,12 @@ ul, ol {
 .chip:hover {
   background: #c9c0c0;
   transform: translateY(-1px);
+}
+
+.chip[aria-pressed='true'] {
+  background: var(--accent, #7130a8);
+  color: #fff;
+  font-weight: 700;
 }
 
 /* ===== Login ===== */

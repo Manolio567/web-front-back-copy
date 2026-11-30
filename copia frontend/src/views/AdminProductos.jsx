@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { solicitar } from '../services/api'
 
 const MAX_IMAGE_SIZE = 5 * 1024 * 1024
 const ALLOWED_IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp']
@@ -18,6 +19,14 @@ function validate(values, images, alts) {
   if (images.length > 0 && (alts.length !== images.length || alts.some((alt) => !alt.trim()))) errors.alts = 'Debes ingresar un texto alternativo para todas las imágenes.'
   return errors
 }
+
+const leerComoDataUrl = (file) =>
+  new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result)
+    reader.onerror = () => reject(new Error(`No se pudo leer ${file.name}`))
+    reader.readAsDataURL(file)
+  })
 
 export default function AdminProductos({ setView, onCreated, embedded = false }) {
   const [values, setValues] = useState(initialValues)
@@ -57,48 +66,25 @@ export default function AdminProductos({ setView, onCreated, embedded = false })
     setStatus('')
     if (Object.keys(validationErrors).length) return
 
-    const endpoint = import.meta.env.VITE_PRODUCTS_API_URL
-    if (!endpoint) {
-      setStatus('Configura VITE_PRODUCTS_API_URL para conectar el formulario con el servidor.')
-      return
-    }
-
-    const body = new FormData()
-    body.append('nombre', values.nombre.trim())
-    body.append('descripcion', values.descripcion.trim())
-    body.append('precio', values.precio)
-    body.append('stock_fisico', values.stock)
-    body.append('activo', values.activo)
-    body.append('moneda', 'CLP')
-    images.forEach((image, index) => {
-      body.append('imagenes', image)
-      body.append('textos_alt', alts[index].trim())
-    })
     setSubmitting(true)
     try {
-      const token = localStorage.getItem('admin_token')
-      const response = await fetch(endpoint, {
+      const imagenesDataUri = await Promise.all(images.map(leerComoDataUrl))
+      const data = await solicitar('/gestion/productos/', {
         method: 'POST',
-        headers: {
-          ...(token ? {'Authorization': `Bearer ${token}`} : {})
+        datos: {
+          nombre: values.nombre.trim(),
+          descripcion: values.descripcion.trim(),
+          precio: Number(values.precio),
+          stock_fisico: Number(values.stock),
+          imagenes: imagenesDataUri,
         },
-        body
       })
-      const data = await response.json().catch(() => null)
-      if (!response.ok) throw new Error(data?.detail || `El servidor respondió con estado ${response.status}.`)
       setValues(initialValues)
       setImages([])
       setAlts([])
       event.target.reset()
       setStatus('Producto creado correctamente.')
-      onCreated?.({
-        ...(data?.product || data || {}),
-        nombre: values.nombre.trim(),
-        descripcion: values.descripcion.trim(),
-        precio: values.precio,
-        stock_fisico: Number(values.stock),
-        activo: values.activo,
-      })
+      onCreated?.(data)
     } catch (error) {
       setStatus(`No se pudo guardar el producto. ${error.message}`)
     } finally {
