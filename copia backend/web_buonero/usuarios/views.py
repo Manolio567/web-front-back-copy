@@ -1,9 +1,12 @@
 from django.contrib.auth.models import User
+from django.db.models import Count
 from rest_framework import status
 from rest_framework.authtoken.models import Token
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import AllowAny, IsAuthenticated
 from rest_framework.response import Response
+
+from gestion.permissions import AdministradorActivo
 
 from .serializers import UserSerializer
 
@@ -66,3 +69,21 @@ def logout(request):
     from django.contrib.auth import logout as cerrar_sesion_django
     cerrar_sesion_django(request)
     return Response(status=204)
+
+
+@api_view(['GET'])
+@permission_classes([AdministradorActivo])
+def cantidad_usuarios(request):
+    return Response({'cantidad': User.objects.count()})
+
+
+@api_view(['GET'])
+@permission_classes([AdministradorActivo])
+def listado_usuarios(request):
+    usuarios = User.objects.annotate(cantidad_ordenes=Count('orden')).order_by('username')
+    return Response([{
+        'id': usuario.id,
+        'username': usuario.username,
+        'email': usuario.email,
+        'ordenes': usuario.cantidad_ordenes,
+    } for usuario in usuarios])

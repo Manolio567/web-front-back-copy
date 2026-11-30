@@ -51,7 +51,8 @@ INSTALLED_APPS = [
     'rest_framework.authtoken',
     'gestion',
     'comercio',
-    'usuarios'
+    'usuarios',
+    'drf_spectacular',
 ]
 
 MIDDLEWARE = [
@@ -107,6 +108,7 @@ REST_FRAMEWORK = {
         'rest_framework.authentication.TokenAuthentication',
         'rest_framework.authentication.SessionAuthentication',
     ],
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
 }
 
 # Permite que el frontend React (Vite) consuma la API desde otro puerto.
@@ -174,5 +176,23 @@ LOGGING = {
     'loggers': {'comercio.services': {'handlers': ['console'], 'level': 'INFO', 'propagate': False}},
 }
 
+SPECTACULAR_SETTINGS = {
+    'TITLE': 'API Armería El Buhonero',
+    'DESCRIPTION': 'Documentación OpenAPI de servicios de Gestión, Catálogo y Comercio.',
+    'VERSION': '1.0.0',
+}
 
+# Webpay Plus (transbank-sdk). Por defecto se usa el ambiente de integración;
+# las credenciales PUBLICAS de TEST se sobreescriben con variables de entorno.
+TRANSBANK_COMMERCE_CODE = os.environ.get('TRANSBANK_COMMERCE_CODE', '597055555532')
+TRANSBANK_API_KEY = os.environ.get(
+    'TRANSBANK_API_KEY', '579B532A7440BB0C9079DED94D31EA1615BACEB56610332264630D42D0A36B1C'
+)
+TRANSBANK_INTEGRATION_TYPE = os.environ.get('TRANSBANK_INTEGRATION_TYPE', 'TEST').upper()
+TRANSBANK_RETURN_URL = os.environ.get(
+    'TRANSBANK_RETURN_URL', 'http://127.0.0.1:8000/pagos/transbank/confirmar/'
+)
+# Destino final después del callback: la SPA del front (http, sin /api).
+TRANSBANK_FRONT_URL = os.environ.get('TRANSBANK_FRONT_URL', 'http://127.0.0.1:5173')
+TRANSBANK_TIMEOUT_MINUTES = int(os.environ.get('TRANSBANK_TIMEOUT_MINUTES', '30'))
 
