@@ -1,2 +1,24 @@
-nombre,descripcion,precio,stock_fisico,moneda,stock_reservado,activo
-bazuca,un arma letal que volara a tus enemigos por los aires,1000000,46,USD,0,true
+nombre,categoria,descripcion,precio,stock_fisico,moneda,stock_reservado,activo
+bazuca,Armas de fuego,"Lanzacohetes portátil antiblindaje de alto poder explosivo, diseñado para neutralizar objetivos fortificados y vehículos pesados a media y larga distancia con gran impacto.",1000000,46,CLP,0,true
+escopeta,Armas de fuego,"Escopeta táctica de acción rápida y gran poder de parada a corta distancia, ideal para despeje de espacios cerrados gracias a su amplia dispersión de perdigones.",10000,27,CLP,2,true
+pistola,Armas de fuego,"Pistola semiautomática ligera, ergonómica y altamente confiable para defensa personal o combate a corta distancia, con recarga rápida y excelente precisión.",8000,41,CLP,7,true
+magnum,Armas de fuego,"Revólver de alto calibre con estructura reforzada y cañón pesado, capaz de disparar munición de gran potencia para atravesar blindajes ligeros y abatir objetivos resistentes.",12000,35,CLP,0,true
+subfusil,Armas de fuego,"Arma de fuego automática compacta con alta cadencia de disparo y bajo retroceso, optimizada para maniobrabilidad y enfrentamientos dinámicos a corta distancia.",15000,29,CLP,4,true
+ballesta,equipamiento,"Ballesta táctica de alta tensión con arco compuesto y riel integrado, diseñada para disparos silenciosos y precisos mediante virotes reforzados de gran penetración.",11000,2,CLP,2,true
+rifle-semiautomatico,Armas de fuego,"Fusil de precisión semiautomático equipado con mira telescópica de largo alcance, cañón flotante y estabilidad superior para disparos certeros a larga distancia.",17000,22,CLP,5,true
+ametralladora,Armas de fuego,"Ametralladora de apoyo ligero alimentada por cinta de alta capacidad, diseñada para fuego de supresión sostenido y control de área en enfrentamientos prolongados.",16000,23,CLP,0,true
+lanzallamas,equipamiento,"Dispositivo táctico presurizado que proyecta un chorro continuo de combustible incendiario a corta y media distancia, ideal para despejar trincheras y zonas cubiertas.",25000,10,CLP,0,true
+municion-9mm,Municion,"Caja con 50 cartuchos estándar de calibre 9mm encamisados, fabricados para ofrecer alimentación fluida, combustión limpia y rendimiento confiable en pistolas y subfusiles.",3000,60,CLP,0,true
+municion-magnum,Municion,"Caja con 12 proyectiles de alto calibre Magnum con punta reforzada, diseñados para maximizar la velocidad de salida y la energía cinética frente a objetivos pesados.",5000,52,CLP,0,true
+municion-rifle,Municion,"Caja con 20 cartuchos metálicos de alta precisión calibrados para fusiles de largo alcance, garantizando trayectoria estable y mínima desviación balística.",5000,39,CLP,0,true
+granada-incendiaria,equipamiento,"Granada táctica con carga química de fósforo blanco que genera combustión intensa y temperaturas extremas al detonar, ideal para denegación de área y control táctico.",6000,15,CLP,0,true
+granada-cegadora,equipamiento,Dispositivo aturdidor no letal de uso táctico que emite un destello luminoso cegador y un estruendo ensordecedor para desorientar temporalmente en incursiones.,6000,13,CLP,0,true
+granada,equipamiento,"Granada de mano fragmentaria de uso defensivo y ofensivo con espoleta retardada, diseñada para detonar con amplia dispersión de esquirlas en un radio controlado.",6000,17,CLP,0,true
+mina,Seguridad,"Mina táctica de proximidad equipada con sensor infrarrojo de movimiento y detonación direccional, ideal para protección perimetral y aseguramiento de accesos.",9000,22,CLP,3,true
+platano,equipamiento,"Dispositivo explosivo camuflado con apariencia de plátano de alto poder detonante, diseñado como trampa táctica sorpresa capaz de provocar una explosión devastadora.",1000000,46,CLP,0,true
+cuchillo,Armas blancas,arma de acero inoxidable cortopunzante,40000,30,CLP,11,true
+navaja,Armas blancas,arma cortopunzante plegable de bolsillo,22000,48,CLP,15,true
+hacha,equipamiento,herramienta/arma cortocontusa compacta con cabezal de acero,59000,32,CLP,0,true
+manopla,equipamiento,arma de acero contundente para cuerpo a cuerpo,12000,19,CLP,2,true
+taser,Seguridad,arma de electrochoque para iscapasitar,70000,27,CLP,7,true
+chaleco-antibalas,Seguridad,prenda de seguridad diseñada para absorver impactos de proyectiles,120000,55,CLP,13,true

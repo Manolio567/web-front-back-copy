@@ -67,6 +67,9 @@ services:
       TRANSBANK_TIMEOUT_MINUTES: "${TRANSBANK_TIMEOUT_MINUTES:-30}"
     ports:
       - "${API_HOST_PORT:-8000}:8000"
+    volumes:
+      - ./data:/app/data
+      - ./web_buonero/scripts:/app/scripts
     command: >
       sh -c "python manage.py migrate --noinput &&
              python manage.py seed_usuarios &&

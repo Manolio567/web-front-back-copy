@@ -4,7 +4,7 @@ from django.core.mail import send_mail
 from django.db import transaction
 from django.utils import timezone
 from pymongo.errors import PyMongoError
-from catalogo.reservas import reservar, finalizar, descartar
+from catalogo.reservas import reservar, finalizar
 from catalogo.store import NoDisponible
 from .models import Orden, Carrito
 
@@ -32,6 +32,7 @@ def conciliar(orden):
     if orden.estado not in ('CONFIRMACION_PENDIENTE', 'REVISION_REQUERIDA'):
         if orden.estado == 'CONFIRMADA':
             consumir_carrito(orden)
+            exportar_compras(orden)
         return orden
     try:
         doc = reservar(str(orden.id), orden.solicitud, orden.vence)
@@ -59,6 +60,17 @@ def conciliar(orden):
         consumir_carrito(orden)
     return orden
 
+def exportar_compras(orden):
+    """Actualiza el CSV sin afectar una compra ya confirmada."""
+    try:
+        from scripts.guardar_compras import guardar_compras_csv
+        archivo = guardar_compras_csv()
+        logger.info('compras exportadas fecha=%s correlacion=%s archivo=%s',
+                    timezone.now().isoformat(), orden.id, archivo)
+    except Exception:
+        # El CSV es una exportación; un problema de disco no revierte la orden.
+        logger.exception('fallo exportando compra fecha=%s correlacion=%s',
+                         timezone.now().isoformat(), orden.id)
 
 def notificar(order_id):
     with transaction.atomic():
@@ -78,7 +90,6 @@ def notificar(order_id):
                            timezone.now().isoformat(), orden.usuario_id, orden.id)
         orden.save(update_fields=['notificacion', 'intentos_notificacion'])
     return orden
-
 
 # --- Webpay Plus -----------------------------------------------------------
 

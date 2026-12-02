@@ -1,0 +1,7 @@
+﻿orden_id,fecha_compra,usuario_id,nombre_cliente,correo,estado,producto_id,producto,precio_unitario,cantidad,subtotal,total_orden,moneda
+c42f6b07-7b5e-455a-9b4a-70d11a4f8a2f,2026-11-30T02:36:04.599260+00:00,4,el yeibi,ola@chao.com,CONFIRMADA,1bd480de-ce84-5608-a288-9b3704712344,pistola,8000,1,8000,8000,CLP
+b080b469-2ed1-4614-9dca-9479441561b7,2026-11-30T02:49:44.779657+00:00,4,el yeibi,ola@chao.com,CONFIRMADA,376e8038-9354-5c29-8e2a-d5d82ee531f7,escopeta,10000,1,10000,80000,CLP
+b080b469-2ed1-4614-9dca-9479441561b7,2026-11-30T02:49:44.779657+00:00,4,el yeibi,ola@chao.com,CONFIRMADA,fcbb72ec-aa41-533f-bb1d-263c0df63eb5,taser,70000,1,70000,80000,CLP
+7574f87e-1a3c-4c93-af8c-eeca3d00834a,2026-11-30T03:23:38.750933+00:00,4,si,ola@chao.com,CONFIRMADA,2073bd53-61cb-539c-a8b2-c16aca62ea3c,magnum,12000,1,12000,12000,CLP
+35f79abd-7dde-4016-8365-eb611ff08df2,2026-11-30T03:39:51.774357+00:00,4,no,ola@chao.com,CONFIRMADA,0981472d-b43c-550d-b325-2b8fe5fc6cad,municion-magnum,5000,24,120000,120000,CLP
+83cd2cdc-ec9d-4de0-8d3b-a0c585ac3d4c,2026-11-30T03:57:35.603484+00:00,4,pollo,ola@chao.com,CONFIRMADA,5b8135cd-1fd2-57a9-8cec-1e4131ac1119,ametralladora,16000,1,16000,16000,CLP
